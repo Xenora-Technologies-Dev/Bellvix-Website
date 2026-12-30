@@ -4,17 +4,6 @@ export type Industry = { id: string; name: string; icon: IconName; summary: stri
 
 export const industries: Industry[] = [
   {
-    id: 'healthcare',
-    name: 'Healthcare & clinics',
-    icon: 'stethoscope',
-    summary: 'Scheduling, rooms, practitioners and patient communication in one system.',
-    needs: ['Room- and practitioner-based booking', 'WhatsApp confirmations and reminders', 'Patient records and reports', 'Role-based access for clinical staff'],
-    links: [
-      { label: 'CliniqFlow case study', href: '/case-studies/cliniqflow' },
-      { label: 'WhatsApp chatbots', href: '/services/ai-automation/whatsapp-chatbot-development' },
-    ],
-  },
-  {
     id: 'trading-distribution',
     name: 'Trading, FMCG & food wholesale',
     icon: 'package',
@@ -39,17 +28,6 @@ export const industries: Industry[] = [
     ],
   },
   {
-    id: 'retail-ecommerce',
-    name: 'Retail & e-commerce',
-    icon: 'store',
-    summary: 'Online stores, inventory and customer messaging that stay in sync.',
-    needs: ['B2C and B2B online stores', 'Stock and order sync with Bellvix OS or Zoho Books', 'WhatsApp order updates', 'SEO and performance marketing'],
-    links: [
-      { label: 'Web & commerce', href: '/services/web-commerce' },
-      { label: 'Zoho Books UAE partner', href: '/zoho-books-uae' },
-    ],
-  },
-  {
     id: 'professional-services',
     name: 'Professional services & SMEs',
     icon: 'briefcase',
@@ -70,6 +48,28 @@ export const industries: Industry[] = [
     links: [
       { label: 'Software & apps', href: '/services/software-development' },
       { label: 'Business systems', href: '/services/business-systems' },
+    ],
+  },
+  {
+    id: 'retail-ecommerce',
+    name: 'Retail & e-commerce',
+    icon: 'store',
+    summary: 'Online stores, inventory and customer messaging that stay in sync.',
+    needs: ['B2C and B2B online stores', 'Stock and order sync with Bellvix OS or Zoho Books', 'WhatsApp order updates', 'SEO and performance marketing'],
+    links: [
+      { label: 'Web & commerce', href: '/services/web-commerce' },
+      { label: 'Zoho Books UAE partner', href: '/zoho-books-uae' },
+    ],
+  },
+  {
+    id: 'healthcare',
+    name: 'Healthcare & clinics',
+    icon: 'stethoscope',
+    summary: 'Scheduling, rooms, practitioners and patient communication in one system.',
+    needs: ['Room- and practitioner-based booking', 'WhatsApp confirmations and reminders', 'Patient records and reports', 'Role-based access for clinical staff'],
+    links: [
+      { label: 'CliniqFlow case study', href: '/case-studies/cliniqflow' },
+      { label: 'WhatsApp chatbots', href: '/services/ai-automation/whatsapp-chatbot-development' },
     ],
   },
 ]

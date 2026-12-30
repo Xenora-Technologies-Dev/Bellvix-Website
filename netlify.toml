@@ -65,6 +65,11 @@
   status = 301
 
 [[redirects]]
+  from = "/services/engineering"
+  to = "/services"
+  status = 301
+
+[[redirects]]
   from = "/services/odc"
   to = "/services/technology-consulting/offshore-development-centre"
   status = 301

@@ -5,7 +5,7 @@ export const company = {
   name: 'Bellvix Technologies',
   shortName: 'Bellvix',
   legalName: 'Bellvix Technologies FZE',
-  tagline: 'IT, Software, AI & Digital Solutions',
+  tagline: 'ERP, UAE E-Invoicing & Zoho Books',
   heroLine: 'Building smarter businesses for a changing world.',
   phone: '+971501807814',
   phoneDisplay: '+971 50 180 7814',
@@ -29,7 +29,8 @@ export const company = {
   mission:
     'We help businesses succeed in a digital-first world. We understand their challenges, engineer the right technology, and keep it evolving as they grow, so it always serves the business and never the other way round.',
   about:
-    'Bellvix Technologies is a UAE-based technology and digital growth company. We help organisations solve business challenges through modern technology, AI, software, branding and digital marketing, from strategy through delivery.',
+    'Bellvix Technologies is a UAE business systems company focused on ERP with Bellvix OS, UAE e-invoicing, and Zoho Books implementation and support. Custom software and automation extend and connect these systems, and our own team in the UAE and India delivers the work.',
+  delivery: 'Our own team in the UAE and India delivers the work, from discovery and implementation through to support.',
 } as const
 
 /** Entity facts block: identical wording on About, footer, llms.txt. */
@@ -37,7 +38,9 @@ export const entityFacts = [
   `Legal name: ${company.legalName}`,
   'Type: Free Zone Establishment (FZE), UAE',
   `Address: ${company.address.line1}, ${company.address.line2}, ${company.address.line3}, ${company.address.country}`,
-  'Offer: IT consulting, software and mobile apps, AI and automation, WhatsApp chatbots, Bellvix OS (company operating system: ERP, CRM, HRMS, project management), UAE e-invoicing readiness and Einvix (in-house e-invoice-only software), Zoho Books UAE reseller partner & support, websites and e-commerce, branding and digital marketing',
+  'Offer: ERP with Bellvix OS, UAE e-invoicing readiness and Einvix (in-house e-invoice-only software), and Zoho Books UAE reseller partner services and support. Supporting services are custom software, integrations and automation.',
+  'Delivery: Our own team in the UAE and India',
+  'Emirates served: Dubai, Sharjah, Ajman, Umm Al Quwain and the wider UAE',
   `Phone and WhatsApp: ${company.phoneDisplay}`,
   `Email: ${company.email}`,
 ]

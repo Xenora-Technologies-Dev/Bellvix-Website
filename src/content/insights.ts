@@ -363,9 +363,9 @@ export const articles: InsightArticle[] = [
           'Bellvix Technologies FZE is registered in the Umm Al Quwain Free Trade Zone and serves businesses across Dubai, Sharjah, Ajman and Umm Al Quwain. Explore our local service pages to see how we work in your emirate:',
         ],
         bullets: [
-          { lead: 'Dubai:', text: 'Custom software, Bellvix OS ERP, UAE e-invoicing 2027, Einvix and Zoho Books for mainland and free zone businesses.' },
+          { lead: 'Dubai:', text: 'Bellvix OS ERP, UAE e-invoicing 2027, Einvix and Zoho Books for mainland and free zone businesses.' },
           { lead: 'Sharjah:', text: 'Van sales ERP, automotive workshop systems, food wholesale trading ERP and e-invoicing for legacy software.' },
-          { lead: 'Ajman:', text: 'Custom ERP workflows, SME Zoho Books setup, websites and WhatsApp automation.' },
+          { lead: 'Ajman:', text: 'Bellvix OS ERP, UAE e-invoicing readiness and Zoho Books setup for SMEs.' },
           { lead: 'Umm Al Quwain (UAQ):', text: 'Local headquarters in UAQ Free Trade Zone supporting UAQ and Northern Emirates businesses.' },
         ],
       },
@@ -376,8 +376,8 @@ export const articles: InsightArticle[] = [
         a: 'No—what matters is UAE-based accountability, local compliance knowledge and responsive support. Bellvix is headquartered in UAQ Free Trade Zone and actively serves clients across Dubai, Sharjah, Ajman and UAQ.',
       },
       {
-        q: 'Can one IT partner handle both our ERP/accounting and our website or WhatsApp automation?',
-        a: 'Yes. Keeping ERP, UAE e-invoicing, Zoho Books, websites and WhatsApp automation with one partner prevents integration gaps and finger-pointing between vendors.',
+        q: 'Can one IT partner handle our business systems and the integrations around them?',
+        a: 'Yes. Keeping your business systems, UAE e-invoicing and the integrations around them with one partner prevents integration gaps and finger-pointing between vendors.',
       },
       {
         q: 'How does Bellvix price IT and ERP projects?',

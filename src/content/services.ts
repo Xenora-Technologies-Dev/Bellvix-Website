@@ -29,79 +29,81 @@ export type Category = {
 
 export const categories: Category[] = [
   {
-    slug: 'technology-consulting',
+    slug: 'business-systems',
     number: '01',
-    name: 'Technology & Consulting',
-    short: 'IT strategy, cloud and dedicated offshore engineering teams.',
-    icon: 'compass',
-    keyword: 'IT consulting UAE',
-    title: 'IT Consulting, Cloud & ODC Services in the UAE',
+    name: 'Business Systems & Compliance',
+    short: 'UAE e-invoicing integration, Zoho Books, system integration and data migration.',
+    icon: 'shield',
+    keyword: 'UAE e-invoicing integration',
+    title: 'UAE E-Invoicing, Zoho Books & ERP Integration',
     description:
-      'IT consulting, IT services, cloud development and offshore development centre (ODC) setup for UAE businesses, from roadmap to managed delivery.',
-    h1: 'IT consulting, cloud and engineering teams for UAE businesses',
+      'UAE e-invoicing integration with your Accredited Service Provider, Zoho Books setup and support, ERP integration and database migration.',
+    h1: 'Business systems and UAE compliance integration',
     intro:
-      'We align technology with how your business actually runs: a clear roadmap, the right infrastructure and, when you need more hands, a dedicated engineering team set up and managed by Bellvix.',
+      'Get your existing systems ready for UAE e-invoicing, connect them to each other and move off legacy software without losing data.',
     subservices: [
       {
-        id: 'it-consulting',
-        name: 'IT consulting & IT services',
+        id: 'uae-e-invoicing-integration',
+        name: 'UAE e-invoicing integration',
         summary:
-          'Strategy, architecture, infrastructure and advisory that align IT with business goals.',
-        bullets: [
-          'Technology roadmaps and digital transformation',
-          'Process optimisation',
-          'IT support, performance and security',
-        ],
+          'Make your ERP or billing system compliant and connect it to your Accredited Service Provider (ASP).',
+        bullets: ['Readiness review and data clean-up', 'End-to-end testing before your deadline'],
+        href: '/e-invoicing-uae',
       },
       {
-        id: 'cloud-development',
-        name: 'Cloud development',
-        summary: 'Cloud-native apps, migration and managed hosting that scale securely.',
-        bullets: ['Migration and deployment', 'Backups and monitoring', 'Cost-aware architecture'],
+        id: 'zoho-books-uae',
+        name: 'Zoho Books setup & support',
+        summary: 'Zoho Books subscriptions, UAE setup, migration, training and ongoing support as an approved reseller partner.',
+        href: '/zoho-books-uae',
       },
       {
-        id: 'offshore-development-centre',
-        name: 'Offshore development centre (ODC)',
+        id: 'zoho-odoo-sap-integration',
+        name: 'Zoho, Odoo & SAP integration',
         summary:
-          'Your own dedicated remote engineering team in India, set up and managed by Bellvix.',
-        bullets: [
-          'Team sizing and hiring for the skills you need',
-          'Delivery management and reporting',
-          'Flexible scale-up or scale-down',
-          'IP and confidentiality protection',
-        ],
-        href: '/services/technology-consulting/offshore-development-centre',
+          'Implementation support, customisation, data sync and integration with your other systems.',
+      },
+      {
+        id: 'jira-confluence',
+        name: 'Jira & Confluence development',
+        summary: 'Custom workflows, automation, dashboards and knowledge spaces.',
+      },
+      {
+        id: 'database-migration',
+        name: 'Database migration',
+        summary: 'Move safely from legacy software or spreadsheets.',
+        bullets: ['Data mapping, cleansing and validation', 'Parallel runs before switch-over'],
       },
     ],
     deliverables: [
-      'Technology assessment and roadmap',
-      'Target architecture and infrastructure plan',
-      'Cloud migration runbook',
-      'Monitoring, backup and security baseline',
-      'ODC team plan and reporting cadence',
+      'E-invoicing readiness assessment',
+      'Data mapping and clean-up plan',
+      'Integration with your Accredited Service Provider',
+      'Test plan and sign-off before go-live',
+      'Migration runbook with parallel run',
     ],
-    tech: ['Cloud hosting', 'Docker', 'Linux', 'PostgreSQL', 'Netlify', 'Railway'],
+    tech: ['Zoho', 'Odoo', 'SAP', 'Jira', 'Confluence', 'PostgreSQL', 'Excel / CSV'],
     related: [
-      { label: 'Software development', href: '/services/software-development' },
-      { label: 'Business systems & compliance', href: '/services/business-systems' },
+      { label: 'UAE e-invoicing 2027 & Einvix', href: '/e-invoicing-uae' },
+      { label: 'Zoho Books UAE partner', href: '/zoho-books-uae' },
+      { label: 'UAE e-invoicing 2027 guide', href: '/insights/uae-e-invoicing-guide' },
       { label: 'Bellvix OS', href: '/bellvix-os' },
     ],
     faqs: [
       {
-        q: 'What does an IT consulting engagement with Bellvix include?',
-        a: 'It starts with a short discovery of your processes, systems and goals. We then deliver a prioritised roadmap covering architecture, infrastructure, security and the highest-value projects, and we can stay on to build, migrate or manage what the roadmap recommends.',
+        q: 'Is Bellvix an Accredited Service Provider for UAE e-invoicing?',
+        a: 'No. Bellvix is not an Accredited Service Provider (ASP). We make your ERP or billing system e-invoicing ready, clean up the data, and connect your system to the ASP you appoint, then test the flow end to end.',
       },
       {
-        q: 'Can you move our systems to the cloud?',
-        a: 'Yes. We plan the migration, set up the target environment, move applications and data with backups and testing, and add monitoring afterwards. The architecture is sized to your usage so you are not paying for capacity you do not need.',
+        q: 'Can you integrate Zoho, Odoo or SAP with our other systems?',
+        a: 'Yes. We support implementation, customisation and data sync for Zoho, Odoo and SAP, and connect them with e-commerce, payment, logistics and reporting tools you already use.',
       },
       {
-        q: 'Where is the offshore development team based?',
-        a: 'Our offshore development centre (ODC) team is based in India and managed by Bellvix, so you get dedicated engineers with UAE-side coordination. The engagement model, team size and duration are discussed and agreed mutually for each client.',
+        q: 'How do you migrate data from old software or spreadsheets?',
+        a: 'We map every field, clean and validate the data, load it into the new system and run both systems in parallel for an agreed period before switching over, so nothing is lost.',
       },
       {
-        q: 'Do you work with small businesses as well as larger companies?',
-        a: 'Yes. We work with single-founder companies, SMEs and larger organisations. The scope is matched to the stage of the business, from a focused advisory session to an ongoing managed engagement.',
+        q: 'Do you build Jira and Confluence automations?',
+        a: 'Yes. We set up custom Jira workflows, automation rules and dashboards, and structure Confluence spaces so teams can find and maintain knowledge.',
       },
     ],
   },
@@ -109,7 +111,7 @@ export const categories: Category[] = [
     slug: 'software-development',
     number: '02',
     name: 'Software & Apps',
-    short: 'Custom software, mobile apps, SaaS products, APIs and internal tools.',
+    short: 'Custom modules, portals, mobile apps and API integrations around your business systems.',
     icon: 'code',
     keyword: 'custom software development UAE',
     title: 'Custom Software & Mobile App Development in the UAE',
@@ -117,7 +119,7 @@ export const categories: Category[] = [
       'Custom software, iOS and Android apps, SaaS products, API integrations and internal tools, built around your processes, users and data.',
     h1: 'Custom software and mobile app development in the UAE',
     intro:
-      'Software built around your processes, users and data, from booking systems and dealer portals to mobile apps published on the App Store and Google Play.',
+      'Custom software that extends and connects your business systems, from dealer portals and internal tools to booking systems and mobile apps published on the App Store and Google Play.',
     subservices: [
       {
         id: 'custom-software-development',
@@ -193,7 +195,7 @@ export const categories: Category[] = [
     slug: 'ai-automation',
     number: '03',
     name: 'AI & Automation',
-    short: 'AI agents, WhatsApp chatbots, workflow automation and AI vision.',
+    short: 'Workflow automation, AI assistants and WhatsApp bots connected to your ERP and CRM.',
     icon: 'bot',
     keyword: 'AI automation UAE',
     title: 'AI Agents, WhatsApp Chatbots & Automation in the UAE',
@@ -201,7 +203,7 @@ export const categories: Category[] = [
       'AI consulting, custom AI software, voice and chat agents, WhatsApp chatbot development, workflow automation and AI vision for UAE businesses.',
     h1: 'AI agents, WhatsApp chatbots and automation for UAE businesses',
     intro:
-      'We look for AI where it gives a real advantage, then build it into the tools your team and customers already use: WhatsApp, email, voice and your CRM or ERP.',
+      'We build automation and AI into your ERP, CRM and the tools your team and customers already use, such as WhatsApp, email and voice, wherever it gives a real advantage.',
     subservices: [
       {
         id: 'ai-consulting',
@@ -280,81 +282,85 @@ export const categories: Category[] = [
     ],
   },
   {
-    slug: 'business-systems',
-    number: '05',
-    name: 'Business Systems & Compliance',
-    short: 'UAE e-invoicing, Zoho/Odoo/SAP, Jira & Confluence and database migration.',
-    icon: 'shield',
-    keyword: 'UAE e-invoicing integration',
-    title: 'UAE E-Invoicing, Zoho, Odoo & SAP Integration',
+    slug: 'technology-consulting',
+    number: '04',
+    name: 'Technology & Consulting',
+    short: 'Systems planning, IT strategy and dedicated engineering teams.',
+    icon: 'compass',
+    keyword: 'IT consulting UAE',
+    title: 'IT Consulting, Cloud & ODC Services in the UAE',
     description:
-      'UAE e-invoicing integration with your Accredited Service Provider, Zoho, Odoo and SAP integration, Jira and Confluence, and database migration.',
-    h1: 'Business systems and UAE compliance integration',
+      'IT consulting, IT services, cloud development and offshore development centre (ODC) setup for UAE businesses, from roadmap to managed delivery.',
+    h1: 'IT consulting, cloud and engineering teams for UAE businesses',
     intro:
-      'Get your existing systems ready for UAE e-invoicing, connect them to each other and move off legacy software without losing data.',
+      'We align technology with how your business actually runs: a clear roadmap, the right infrastructure and, when you need more hands, a dedicated engineering team set up and managed by Bellvix.',
     subservices: [
       {
-        id: 'uae-e-invoicing-integration',
-        name: 'UAE e-invoicing integration',
+        id: 'it-consulting',
+        name: 'IT consulting & IT services',
         summary:
-          'Make your ERP or billing system compliant and connect it to your Accredited Service Provider (ASP).',
-        bullets: ['Readiness review and data clean-up', 'End-to-end testing before your deadline'],
-        href: '/e-invoicing-uae',
+          'Strategy, architecture, infrastructure and advisory that align IT with business goals.',
+        bullets: [
+          'Technology roadmaps and digital transformation',
+          'Process optimisation',
+          'IT support, performance and security',
+        ],
       },
       {
-        id: 'zoho-odoo-sap-integration',
-        name: 'Zoho, Odoo & SAP integration',
+        id: 'cloud-development',
+        name: 'Cloud development',
+        summary: 'Cloud-native apps, migration and managed hosting that scale securely.',
+        bullets: ['Migration and deployment', 'Backups and monitoring', 'Cost-aware architecture'],
+      },
+      {
+        id: 'offshore-development-centre',
+        name: 'Offshore development centre (ODC)',
         summary:
-          'Implementation support, customisation, data sync and integration with your other systems.',
-      },
-      {
-        id: 'jira-confluence',
-        name: 'Jira & Confluence development',
-        summary: 'Custom workflows, automation, dashboards and knowledge spaces.',
-      },
-      {
-        id: 'database-migration',
-        name: 'Database migration',
-        summary: 'Move safely from legacy software or spreadsheets.',
-        bullets: ['Data mapping, cleansing and validation', 'Parallel runs before switch-over'],
+          'Your own dedicated remote engineering team in India, set up and managed by Bellvix.',
+        bullets: [
+          'Team sizing and hiring for the skills you need',
+          'Delivery management and reporting',
+          'Flexible scale-up or scale-down',
+          'IP and confidentiality protection',
+        ],
+        href: '/services/technology-consulting/offshore-development-centre',
       },
     ],
     deliverables: [
-      'E-invoicing readiness assessment',
-      'Data mapping and clean-up plan',
-      'Integration with your Accredited Service Provider',
-      'Test plan and sign-off before go-live',
-      'Migration runbook with parallel run',
+      'Technology assessment and roadmap',
+      'Target architecture and infrastructure plan',
+      'Cloud migration runbook',
+      'Monitoring, backup and security baseline',
+      'ODC team plan and reporting cadence',
     ],
-    tech: ['Zoho', 'Odoo', 'SAP', 'Jira', 'Confluence', 'PostgreSQL', 'Excel / CSV'],
+    tech: ['Cloud hosting', 'Docker', 'Linux', 'PostgreSQL', 'Netlify', 'Railway'],
     related: [
-      { label: 'UAE e-invoicing 2027 & Einvix', href: '/e-invoicing-uae' },
-      { label: 'Zoho Books UAE partner', href: '/zoho-books-uae' },
-      { label: 'UAE e-invoicing 2027 guide', href: '/insights/uae-e-invoicing-guide' },
+      { label: 'Software development', href: '/services/software-development' },
+      { label: 'Business systems & compliance', href: '/services/business-systems' },
       { label: 'Bellvix OS', href: '/bellvix-os' },
     ],
     faqs: [
       {
-        q: 'Is Bellvix an Accredited Service Provider for UAE e-invoicing?',
-        a: 'No. Bellvix is not an Accredited Service Provider (ASP). We make your ERP or billing system e-invoicing ready, clean up the data, and connect your system to the ASP you appoint, then test the flow end to end.',
+        q: 'What does an IT consulting engagement with Bellvix include?',
+        a: 'It starts with a short discovery of your processes, systems and goals. We then deliver a prioritised roadmap covering architecture, infrastructure, security and the highest-value projects, and we can stay on to build, migrate or manage what the roadmap recommends.',
       },
       {
-        q: 'Can you integrate Zoho, Odoo or SAP with our other systems?',
-        a: 'Yes. We support implementation, customisation and data sync for Zoho, Odoo and SAP, and connect them with e-commerce, payment, logistics and reporting tools you already use.',
+        q: 'Can you move our systems to the cloud?',
+        a: 'Yes. We plan the migration, set up the target environment, move applications and data with backups and testing, and add monitoring afterwards. The architecture is sized to your usage so you are not paying for capacity you do not need.',
       },
       {
-        q: 'How do you migrate data from old software or spreadsheets?',
-        a: 'We map every field, clean and validate the data, load it into the new system and run both systems in parallel for an agreed period before switching over, so nothing is lost.',
+        q: 'Where is the offshore development team based?',
+        a: 'Our offshore development centre (ODC) team is based in India and managed by Bellvix, so you get dedicated engineers with UAE-side coordination. The engagement model, team size and duration are discussed and agreed mutually for each client.',
       },
       {
-        q: 'Do you build Jira and Confluence automations?',
-        a: 'Yes. We set up custom Jira workflows, automation rules and dashboards, and structure Confluence spaces so teams can find and maintain knowledge.',
+        q: 'Do you work with small businesses as well as larger companies?',
+        a: 'Yes. We work with single-founder companies, SMEs and larger organisations. The scope is matched to the stage of the business, from a focused advisory session to an ongoing managed engagement.',
       },
     ],
   },
   {
     slug: 'web-commerce',
-    number: '06',
+    number: '05',
     name: 'Web & Commerce',
     short: 'Websites, e-commerce stores, domains and business email.',
     icon: 'globe',
@@ -419,7 +425,7 @@ export const categories: Category[] = [
   },
   {
     slug: 'brand-marketing',
-    number: '07',
+    number: '06',
     name: 'Brand, Design & Digital Marketing',
     short: 'Branding, UI/UX, digital marketing, video and AI video.',
     icon: 'palette',
@@ -477,64 +483,75 @@ export const categories: Category[] = [
       },
     ],
   },
-  {
-    slug: 'engineering',
-    number: '08',
-    name: 'Engineering & Industrial Technology',
-    short: 'Test automation, embedded systems and IoT, drones and prototyping.',
-    icon: 'cpu',
-    keyword: 'embedded systems and IoT UAE',
-    title: 'Engineering & Industrial Technology',
-    description:
-      'Test and measurement automation, embedded systems and IoT, drone and UAV solutions and training, and rapid prototyping.',
-    h1: 'Engineering and industrial technology',
-    intro: 'Specialist engineering services for products, labs and industrial operations.',
-    subservices: [
-      {
-        id: 'test-measurement-automation',
-        name: 'Test & measurement automation',
-        summary: 'Automated test and validation systems from R&D to production, for accuracy and traceability.',
-      },
-      {
-        id: 'embedded-iot',
-        name: 'Embedded systems & IoT',
-        summary: 'Hardware, firmware and real-time software for connected devices and industrial automation.',
-      },
-      {
-        id: 'drone-uav',
-        name: 'Drone / UAV solutions & training',
-        summary: 'UAV systems for industrial and commercial use, plus drone build and flight training programmes.',
-      },
-      {
-        id: 'rapid-prototyping',
-        name: 'Rapid prototyping',
-        summary: '3D printing, functional prototypes, and custom fixtures and tooling.',
-      },
-    ],
-    deliverables: [],
-    tech: [],
-    related: [
-      { label: 'Technology & consulting', href: '/services/technology-consulting' },
-      { label: 'Contact us', href: '/contact' },
-    ],
-    faqs: [],
-  },
 ]
 
 export const categoryBySlug = (slug: string) => categories.find((c) => c.slug === slug)
 
 export type Pillar = { number: string; name: string; short: string; href: string; icon: IconName; featured?: boolean }
 
-/** 8 pillars in brand order; P4 is Bellvix OS. */
-export const pillars: Pillar[] = [
-  ...categories.slice(0, 3).map((c) => ({ number: c.number, name: c.name, short: c.short, href: `/services/${c.slug}`, icon: c.icon })),
+export type CoreService = { name: string; short: string; href: string; icon: IconName; cta: string; points: string[] }
+
+/** The three core services Bellvix leads with. */
+export const coreServices: CoreService[] = [
   {
-    number: '04',
-    name: 'Bellvix OS',
-    short: 'The company operating system: ERP, CRM, HRMS, projects and AI in one platform.',
+    name: 'ERP with Bellvix OS',
+    short: 'Our company operating system for running sales, purchasing, inventory and finance in one place.',
     href: '/bellvix-os',
     icon: 'layers',
-    featured: true,
+    cta: 'Explore Bellvix OS',
+    points: ['ERP, CRM, HRMS and projects', 'Van sales, food wholesale and garage workflows', 'UAE VAT and Corporate Tax built in'],
   },
-  ...categories.slice(3).map((c) => ({ number: c.number, name: c.name, short: c.short, href: `/services/${c.slug}`, icon: c.icon })),
+  {
+    name: 'UAE e-invoicing',
+    short: 'Readiness, ASP appointment and implementation ahead of the 2027 UAE e-invoicing deadlines.',
+    href: '/e-invoicing-uae',
+    icon: 'receipt',
+    cta: 'See e-invoicing services',
+    points: ['Readiness gap analysis', 'EmaraTax ASP appointment', 'Software integration and Einvix'],
+  },
+  {
+    name: 'Zoho Books',
+    short: 'Zoho Books subscriptions, implementation and support from an approved UAE reseller partner.',
+    href: '/zoho-books-uae',
+    icon: 'chart',
+    cta: 'See Zoho Books services',
+    points: ['Subscription and UAE setup', 'Data migration and training', 'Ongoing partner support'],
+  },
+]
+
+/** Supporting services that extend and connect the core systems. */
+export const supportServices: CoreService[] = [
+  {
+    name: 'Custom software',
+    short: 'Custom modules, portals and mobile apps built around the systems your business runs on.',
+    href: '/services/software-development',
+    icon: 'code',
+    cta: 'Custom software',
+    points: [],
+  },
+  {
+    name: 'Integrations & migration',
+    short: 'Connect your ERP and accounting to other tools, and move data safely from legacy software.',
+    href: '/services/business-systems',
+    icon: 'plug',
+    cta: 'Integrations & migration',
+    points: [],
+  },
+  {
+    name: 'Automation & AI',
+    short: 'Workflow automation, AI assistants and WhatsApp bots that work with your ERP and CRM data.',
+    href: '/services/ai-automation',
+    icon: 'bot',
+    cta: 'Automation & AI',
+    points: [],
+  },
+]
+
+/** Lower-priority services, shown last. */
+export const otherServices = categories.filter((c) => ['technology-consulting', 'web-commerce', 'brand-marketing'].includes(c.slug))
+
+/** Footer and overview order: core first, websites and marketing last. */
+export const pillars: Pillar[] = [
+  ...coreServices.map((s, i) => ({ number: `0${i + 1}`, name: s.name, short: s.short, href: s.href, icon: s.icon, featured: true })),
+  ...categories.map((c, i) => ({ number: `0${i + 4}`, name: c.name, short: c.short, href: `/services/${c.slug}`, icon: c.icon })),
 ]

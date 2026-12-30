@@ -26,28 +26,28 @@ export const locations: LocationPage[] = [
     slug: 'it-company-dubai',
     emirate: 'Dubai',
     shortName: 'Dubai',
-    title: 'IT Company in Dubai | Software, ERP & E-Invoicing',
+    title: 'IT Company in Dubai | ERP, E-Invoicing & Zoho Books',
     description:
-      'UAE IT company serving Dubai businesses: custom software, Bellvix OS ERP, UAE e-invoicing 2027, Einvix, Zoho Books setup and WhatsApp automation.',
-    h1: 'IT company serving Dubai businesses with software, ERP and e-invoicing',
+      'IT company serving Dubai businesses: Bellvix OS ERP, UAE e-invoicing 2027, Einvix, and Zoho Books setup and support.',
+    h1: 'IT company serving Dubai businesses with ERP, e-invoicing and Zoho Books',
     eyebrow: 'Serving Dubai · UAE',
     intro:
-      'Bellvix Technologies FZE is a UAE-registered technology partner serving companies across Dubai—from trading houses and food distributors to clinics, workshops and fast-growing SMEs. We deliver custom software, Bellvix OS ERP, UAE e-invoicing readiness, Zoho Books setup and WhatsApp automation.',
+      'Bellvix Technologies FZE is a UAE-registered technology partner serving companies across Dubai—from trading houses and food distributors to clinics, workshops and fast-growing SMEs. We deliver Bellvix OS ERP, UAE e-invoicing readiness, and Zoho Books setup and support.',
     areaServedName: 'Dubai',
     localContext: [
-      'Dubai businesses move quickly and often outgrow disconnected spreadsheets, manual WhatsApp order taking and rigid off-the-shelf tools. Whether you operate in mainland Dubai or a Dubai free zone, we work directly with your leadership and operations teams to build systems that fit how you actually trade.',
-      'Bellvix Technologies FZE is headquartered in the Umm Al Quwain Free Trade Zone and serves clients across Dubai with focused discovery, UAE-based project coordination and a dedicated engineering team.',
+      'Dubai businesses move quickly and often outgrow disconnected spreadsheets, manual WhatsApp order taking and disconnected systems. Whether you operate in mainland Dubai or a Dubai free zone, we work directly with your leadership and operations teams to build systems that fit how you actually trade.',
+      'Bellvix Technologies FZE is headquartered in the Umm Al Quwain Free Trade Zone and serves clients across Dubai with focused discovery and UAE-based project coordination.',
     ],
     highlights: [
       { name: 'UAE e-invoicing 2027 & Einvix', text: 'Readiness gap analysis, EmaraTax ASP registration and appointment, ERP integration and Einvix—our in-house e-invoice-only software for legacy or offline systems.' },
       { name: 'Bellvix OS ERP', text: 'Company operating system covering ERP, CRM, HRMS, van sales mobile invoicing, food wholesale distribution and workshop job cards.' },
       { name: 'Zoho Books UAE partner', text: 'Approved Zoho Books reseller partner for setup, data migration, UAE VAT, e-invoicing configuration and ongoing support via zohosupport@bellvix.com.' },
-      { name: 'Custom software & WhatsApp bots', text: 'Web apps, mobile apps, AI workflows and WhatsApp chatbots for bookings, reminders and live ERP queries.' },
+      { name: 'Custom software & automation', text: 'Integrations, custom modules and WhatsApp automation that extend and connect your ERP and accounting systems.' },
     ],
     faqs: [
       {
         q: 'Does Bellvix work with companies in Dubai?',
-        a: 'Yes. Bellvix Technologies FZE is registered in the UAQ Free Trade Zone and serves businesses across Dubai, both mainland and free zones, for software development, Bellvix OS ERP, Zoho Books and UAE e-invoicing.',
+        a: 'Yes. Bellvix Technologies FZE is registered in the UAQ Free Trade Zone and serves businesses across Dubai, both mainland and free zones, for Bellvix OS ERP, UAE e-invoicing and Zoho Books.',
       },
       {
         q: 'Can you help our Dubai business prepare for UAE e-invoicing 2027?',
@@ -63,13 +63,13 @@ export const locations: LocationPage[] = [
     slug: 'it-company-sharjah',
     emirate: 'Sharjah',
     shortName: 'Sharjah',
-    title: 'IT Company in Sharjah | Software, ERP & E-Invoicing',
+    title: 'IT Company in Sharjah | ERP, E-Invoicing & Zoho Books',
     description:
-      'UAE IT partner serving Sharjah businesses: ERP software, van sales, workshop systems, UAE e-invoicing 2027, Einvix, Zoho Books and custom apps.',
-    h1: 'IT company serving Sharjah businesses with ERP, software and e-invoicing',
+      'IT partner serving Sharjah businesses: ERP software, van sales, workshop systems, UAE e-invoicing 2027, Einvix and Zoho Books.',
+    h1: 'IT company serving Sharjah businesses with ERP, e-invoicing and Zoho Books',
     eyebrow: 'Serving Sharjah · UAE',
     intro:
-      'Bellvix Technologies FZE serves trading companies, industrial firms, workshops, clinics and SMEs across Sharjah. From Bellvix OS ERP and Zoho Books to UAE e-invoicing 2027 and WhatsApp automation, we build practical technology that saves time on the floor and keeps accounts compliant.',
+      'Bellvix Technologies FZE serves trading companies, industrial firms, workshops, clinics and SMEs across Sharjah. With Bellvix OS ERP, UAE e-invoicing 2027 and Zoho Books, we deliver practical technology that saves time on the floor and keeps accounts compliant.',
     areaServedName: 'Sharjah',
     localContext: [
       'Sharjah is home to thousands of wholesale distributors, automotive workshops, manufacturing units and family-run trading companies. Many run proven legacy billing tools or manual warehouse sheets that now need tighter stock control and UAE e-invoicing readiness.',
@@ -79,12 +79,12 @@ export const locations: LocationPage[] = [
       { name: 'Food wholesale & van sales ERP', text: 'Bellvix OS modules for multi-warehouse stock, van loading, FEFO batch tracking, offline mobile invoicing and day-end cash reconciliation.' },
       { name: 'Automotive workshop & garage ERP', text: 'Vehicle master, job cards, customer estimates, workshop task board, insurance claims and payment-gated vehicle release.' },
       { name: 'UAE e-invoicing & Einvix', text: 'ASP appointment guidance on EmaraTax, ERP integration and Einvix for Sharjah companies on legacy or offline billing software.' },
-      { name: 'Zoho Books & websites', text: 'Approved Zoho Books partner for UAE cloud accounting plus fast, SEO-ready business websites and WhatsApp chatbots.' },
+      { name: 'Zoho Books UAE partner', text: 'Approved Zoho Books reseller partner for subscriptions, setup, migration, training and ongoing support.' },
     ],
     faqs: [
       {
         q: 'Does Bellvix serve industrial and trading companies in Sharjah?',
-        a: 'Yes. We work with trading, distribution, workshop and service businesses across Sharjah, delivering Bellvix OS ERP, custom software, Zoho Books and UAE e-invoicing integration.',
+        a: 'Yes. We work with trading, distribution, workshop and service businesses across Sharjah, delivering Bellvix OS ERP, UAE e-invoicing integration and Zoho Books.',
       },
       {
         q: 'We use offline billing software in Sharjah—do we have to replace it for e-invoicing?',
@@ -100,23 +100,23 @@ export const locations: LocationPage[] = [
     slug: 'it-company-ajman',
     emirate: 'Ajman',
     shortName: 'Ajman',
-    title: 'IT Company in Ajman | Software, ERP & E-Invoicing',
+    title: 'IT Company in Ajman | ERP, E-Invoicing & Zoho Books',
     description:
-      'UAE IT company serving Ajman businesses: custom ERP, Zoho Books partner, UAE e-invoicing 2027, Einvix, websites and WhatsApp automation.',
-    h1: 'IT company serving Ajman businesses with software, ERP and e-invoicing',
+      'IT company serving Ajman businesses: Bellvix OS ERP, UAE e-invoicing 2027, Einvix, and Zoho Books setup and support.',
+    h1: 'IT company serving Ajman businesses with ERP, e-invoicing and Zoho Books',
     eyebrow: 'Serving Ajman · UAE',
     intro:
-      'Bellvix Technologies FZE works closely with SMEs, business services firms, wholesalers, clinics and workshops across Ajman. We deliver custom ERP workflows, Bellvix OS, Zoho Books accounting setup, UAE e-invoicing readiness and WhatsApp automation.',
+      'Bellvix Technologies FZE works closely with SMEs, business services firms, wholesalers, clinics and workshops across Ajman. We deliver Bellvix OS ERP, UAE e-invoicing readiness and Zoho Books accounting setup.',
     areaServedName: 'Ajman',
     localContext: [
       'Growing companies in Ajman—across mainland commercial areas and Ajman Free Zone—need reliable IT partners who understand UAE VAT, EmaraTax e-invoicing deadlines and lean SME operations without enterprise bloat.',
       'Registered in neighbouring Umm Al Quwain Free Trade Zone, Bellvix provides direct UAE account management and structured delivery for Ajman businesses.',
     ],
     highlights: [
-      { name: 'Custom ERP & workflow automation', text: 'Tailored ERP features, multi-organisation setups and custom approval workflows built around your real business process.' },
+      { name: 'Bellvix OS ERP', text: 'ERP for sales, purchasing, inventory and finance, with custom workflows built around your real business process.' },
       { name: 'Zoho Books UAE partner', text: 'Subscription, setup, data migration, UAE VAT configuration, e-invoicing setup and ongoing partner support via zohosupport@bellvix.com.' },
       { name: 'UAE e-invoicing 2027 & Einvix', text: 'Readiness gap analysis, EmaraTax ASP registration and appointment, software integration and Einvix for legacy or offline systems.' },
-      { name: 'Websites, branding & WhatsApp bots', text: 'Conversion-focused websites, SEO foundations and WhatsApp chatbots that capture enquiries and automate confirmations.' },
+      { name: 'Integrations & automation', text: 'Integrations, multi-organisation setups and approval workflows that connect and automate your business systems.' },
     ],
     faqs: [
       {
@@ -139,21 +139,21 @@ export const locations: LocationPage[] = [
     shortName: 'Umm Al Quwain (UAQ)',
     title: 'IT Company in Umm Al Quwain (UAQ)',
     description:
-      'Bellvix Technologies FZE in UAQ Free Trade Zone: IT consulting, custom software, Bellvix OS ERP, UAE e-invoicing 2027, Einvix and Zoho Books.',
-    h1: 'IT company in Umm Al Quwain for software, ERP and UAE e-invoicing',
+      'Bellvix Technologies FZE in UAQ Free Trade Zone: Bellvix OS ERP, UAE e-invoicing 2027, Einvix, and Zoho Books setup and support.',
+    h1: 'IT company in Umm Al Quwain for ERP, e-invoicing and Zoho Books',
     eyebrow: 'Umm Al Quwain · Headquarters',
     intro:
-      'Bellvix Technologies FZE is registered right in Umm Al Quwain at Al Shmookh Business Center, One UAQ, UAQ Free Trade Zone. We partner with UAQ and Northern Emirates businesses for IT consulting, custom software, Bellvix OS ERP, Zoho Books and UAE e-invoicing 2027.',
+      'Bellvix Technologies FZE is registered right in Umm Al Quwain at Al Shmookh Business Center, One UAQ, UAQ Free Trade Zone. We partner with UAQ and Northern Emirates businesses for Bellvix OS ERP, UAE e-invoicing 2027 and Zoho Books.',
     areaServedName: 'Umm Al Quwain',
     localContext: [
-      'Being based in Umm Al Quwain Free Trade Zone means UAQ businesses have a local technology partner on their doorstep—one that builds production ERP systems, WhatsApp automation and UAE compliance workflows for companies across the Emirates.',
+      'Being based in Umm Al Quwain Free Trade Zone means UAQ businesses have a local technology partner on their doorstep—one that builds production ERP systems and UAE compliance workflows for companies across the Emirates.',
       'Whether you are a UAQ Free Trade Zone company setting up clean cloud accounting in Zoho Books, a food distributor rolling out van sales ERP, or an established business preparing for UAE e-invoicing 2027, we work side by side with your team.',
     ],
     highlights: [
       { name: 'Local UAQ technology partner', text: 'Registered at Al Shmookh Business Center, One UAQ, UAQ Free Trade Zone, serving UAQ and the wider UAE.' },
       { name: 'UAE e-invoicing 2027 & Einvix', text: 'Gap analysis, EmaraTax ASP appointment, software integration and Einvix—our in-house e-invoice-only software for legacy or offline billing tools.' },
-      { name: 'Bellvix OS & Zoho Books', text: 'Bellvix OS implementation, and Zoho Books setup and support as an approved reseller partner.' },
-      { name: 'Websites, apps & AI automation', text: 'Business websites, e-commerce, mobile apps, WhatsApp chatbots and dedicated offshore engineering teams.' },
+      { name: 'Bellvix OS ERP', text: 'Our company operating system for sales, purchasing, inventory and finance, with UAE VAT and Corporate Tax built in.' },
+      { name: 'Zoho Books UAE partner', text: 'Zoho Books subscriptions, setup, migration and ongoing support from an approved reseller partner.' },
     ],
     faqs: [
       {
@@ -162,7 +162,7 @@ export const locations: LocationPage[] = [
       },
       {
         q: 'What IT services do you offer to UAQ businesses?',
-        a: 'We offer IT consulting, custom software and mobile apps, Bellvix OS ERP, approved Zoho Books setup and support, UAE e-invoicing readiness and Einvix, WhatsApp chatbots, websites and digital marketing.',
+        a: 'We focus on Bellvix OS ERP, UAE e-invoicing readiness and Einvix, and Zoho Books setup and support as an approved reseller partner. We also provide custom software, integrations and automation around those systems.',
       },
       {
         q: 'Can we meet or speak directly with the Bellvix team?',

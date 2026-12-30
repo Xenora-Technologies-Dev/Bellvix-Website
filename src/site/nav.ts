@@ -15,8 +15,6 @@ export const serviceGroups: NavGroup[] = categories.map((c) => ({
 export const osLinks: NavLink[] = [
   { label: 'Overview', href: '/bellvix-os', desc: 'The company operating system' },
   { label: 'Editions', href: '/bellvix-os/editions', desc: 'Lite, SaaS and Enterprise' },
-  { label: 'UAE E-Invoicing 2027 & Einvix', href: '/e-invoicing-uae' },
-  { label: 'Zoho Books UAE Partner', href: '/zoho-books-uae' },
   { label: 'ERP', href: '/bellvix-os#erp' },
   { label: 'CRM', href: '/bellvix-os#crm' },
   { label: 'HRMS', href: '/bellvix-os#hrms' },
@@ -43,9 +41,9 @@ export const leadLinks: NavLink[] = [
 ]
 
 export const primaryLinks: NavLink[] = [
+  { label: 'Bellvix OS', href: '/bellvix-os' },
   { label: 'E-Invoicing', href: '/e-invoicing-uae' },
   { label: 'Zoho Books', href: '/zoho-books-uae' },
-  { label: 'Bellvix OS', href: '/bellvix-os' },
   { label: 'Case Studies', href: '/case-studies' },
   { label: 'Insights', href: '/insights' },
   { label: 'Contact', href: '/contact' },

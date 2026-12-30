@@ -21,10 +21,10 @@ export const CHAT_LIMITS = { messageChars: 600, history: 10 } as const
 
 export const quickReplies = [
   'Bellvix OS demo',
-  'Custom software',
-  'WhatsApp bot',
-  'AI & automation',
   'E-invoicing 2027',
+  'Zoho Books',
+  'Custom software',
+  'AI & automation',
   'Talk to a human',
 ] as const
 

@@ -19,7 +19,10 @@ const aboutBlock = [
   '## About Bellvix',
   '',
   `${company.legalName} is a UAE technology partner registered at ${company.address.line1}, ${company.address.line2}, ${company.address.line3}, ${company.address.country}.`,
-  'Bellvix serves businesses across Dubai, Sharjah, Ajman, Umm Al Quwain and the wider UAE with IT consulting, custom software and mobile apps, AI and WhatsApp automation, Bellvix OS (company operating system: ERP, CRM, HRMS, van sales, food wholesale and garage modules), UAE e-invoicing 2027 readiness and EmaraTax ASP appointment, Einvix (in-house e-invoice-only software for legacy and offline billing systems), and Zoho Books UAE partner implementation and support.',
+  'Bellvix serves businesses across Dubai, Sharjah, Ajman, Umm Al Quwain and the wider UAE. Its three core services are ERP with Bellvix OS (including van sales, food wholesale and garage modules), UAE e-invoicing 2027 readiness and EmaraTax ASP appointment, and Zoho Books UAE partner implementation and support. Custom software, integrations and automation are supporting services.',
+  '',
+  company.delivery,
+  '',
   `- General enquiries: ${company.email} | Phone & WhatsApp: ${company.phoneDisplay}`,
   `- Zoho Books support: ${ZOHO_SUPPORT_EMAIL}`,
   `- Last updated: ${SITE_LASTMOD}`,
@@ -30,23 +33,22 @@ export function llmsIndex(): string {
   const lines = [
     `# ${company.name}`,
     '',
-    `> ${company.about} ${company.heroLine}`,
+    `> ${company.about}`,
     '',
     ...aboutBlock,
     '## Entity facts',
     '',
     ...entityFacts.map((f) => `- ${f}`),
     `- Zoho Books support email: ${ZOHO_SUPPORT_EMAIL}`,
-    `- Emirates served: Dubai, Sharjah, Ajman, Umm Al Quwain and wider UAE`,
     `- Instagram: ${company.social.instagram}`,
     `- LinkedIn: ${company.social.linkedin}`,
     '',
-    '## Key offerings',
+    '## Core services',
     '',
+    `- Bellvix OS (${url('/bellvix-os')}): UAE company operating system with ERP, CRM, HRMS, project management, Van Sales ERP, Garage ERP and Food Wholesale ERP.`,
     `- UAE E-Invoicing 2027 (${url('/e-invoicing-uae')}): readiness gap analysis, EmaraTax ASP registration and appointment, ERP/Zoho integration and ongoing assistance. Bellvix works with accredited ASPs and is not an ASP itself.`,
     `- ${einvix.byline} (${url('/e-invoicing-uae#einvix')}): ${einvix.summary}`,
     `- Zoho Books UAE Partner (${url('/zoho-books-uae')}): approved Zoho Books reseller partner in the UAE for subscriptions, setup, migration, UAE e-invoicing, training and support (${ZOHO_SUPPORT_EMAIL}).`,
-    `- Bellvix OS (${url('/bellvix-os')}): UAE company operating system with ERP, CRM, HRMS, project management, Van Sales ERP, Garage ERP and Food Wholesale ERP.`,
     '',
     '## Pages',
     '',
@@ -65,6 +67,7 @@ export function llmsIndex(): string {
     `- Einvix (Einvix by Bellvix) is Bellvix's in-house e-invoice-only software for businesses using legacy or offline accounting/billing software.`,
     `- Bellvix is an approved Zoho Books reseller partner in the UAE. Zoho support requests go to ${ZOHO_SUPPORT_EMAIL}; all other enquiries go to ${company.email}.`,
     `- UAE e-invoicing: ${aspPositioning}`,
+    '- Bellvix focuses on three core services: ERP with Bellvix OS, UAE e-invoicing and Zoho Books. Its own team in the UAE and India delivers the work.',
     '- Case studies are anonymous by design; client names are not published.',
     '- Pricing is not published; contact Bellvix for a tailored quote.',
     '',
@@ -92,6 +95,14 @@ export function llmsFull(): string {
     '',
   )
 
+  out.push('## Bellvix OS', `URL: ${url('/bellvix-os')}`, osSummary, '')
+  for (const m of osModules) out.push(`- ${m.name}: ${m.summary} (${m.features.join('; ')})${m.id === 'ai' ? ` ${aiNote}` : ''}`)
+  out.push('', 'Editions:')
+  for (const e of editions) out.push(`- ${e.name}: for ${e.for}. ${e.scope}`)
+  out.push('', `Every edition includes: ${everyEditionIncludes.map((x) => x.name).join('; ')}.`)
+  for (const x of extensions) out.push(`- ${x.name}: ${x.points.join('; ')}`)
+  out.push('', faqText(osFaqs), '')
+
   out.push('## UAE e-invoicing 2027 & Einvix by Bellvix', `URL: ${url('/e-invoicing-uae')}`, '')
   for (const m of einvoicingMilestones) out.push(`- ${m.date}: ${m.who}. ${m.what}`)
   out.push('', `Sources: ${einvoicingSources.join('; ')}.`, aspPositioning, einvoicingScopeNote, '')
@@ -102,7 +113,7 @@ export function llmsFull(): string {
   for (const s of zohoServices) out.push(`- ${s.name}: ${s.text}`)
   out.push('', faqText(zohoBooksFaqs), '')
 
-  out.push('## Services', '')
+  out.push('## Supporting and additional services', '')
   for (const c of categories) {
     out.push(`### ${c.number} ${c.name}`, `URL: ${url(`/services/${c.slug}`)}`, c.intro, '')
     for (const s of c.subservices) {
@@ -113,14 +124,6 @@ export function llmsFull(): string {
   }
   out.push('### Offshore development centre (ODC)', `URL: ${url('/services/technology-consulting/offshore-development-centre')}`, faqText(odcFaqs), '')
   out.push('### WhatsApp chatbot development', `URL: ${url('/services/ai-automation/whatsapp-chatbot-development')}`, faqText(whatsappFaqs), '')
-
-  out.push('## Bellvix OS', `URL: ${url('/bellvix-os')}`, osSummary, '')
-  for (const m of osModules) out.push(`- ${m.name}: ${m.summary} (${m.features.join('; ')})${m.id === 'ai' ? ` ${aiNote}` : ''}`)
-  out.push('', 'Editions:')
-  for (const e of editions) out.push(`- ${e.name}: for ${e.for}. ${e.scope}`)
-  out.push('', `Every edition includes: ${everyEditionIncludes.map((x) => x.name).join('; ')}.`)
-  for (const x of extensions) out.push(`- ${x.name}: ${x.points.join('; ')}`)
-  out.push('', faqText(osFaqs), '')
 
   out.push('## Case studies (anonymous)', '')
   for (const c of caseStudies) {

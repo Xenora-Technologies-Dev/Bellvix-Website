@@ -50,7 +50,7 @@ export default function Location({ route }: { route: Route }) {
         <div className="mt-8 grid gap-6 rounded-xl border border-white/8 bg-panel p-7 lg:grid-cols-12">
           <div className="lg:col-span-8">
             <h3 className="text-lg font-semibold">How we work with {loc.emirate} clients</h3>
-            <p className="mt-2 text-sm leading-relaxed text-mute">{loc.localContext[1]}</p>
+            <p className="mt-2 text-sm leading-relaxed text-mute">{loc.localContext[1]} {company.delivery}</p>
             <div className="mt-5 flex flex-wrap gap-3">
               <Button href="/bellvix-os" variant="secondary" arrow>
                 Explore Bellvix OS
@@ -88,7 +88,7 @@ export default function Location({ route }: { route: Route }) {
           {otherLocations.map((o) => (
             <a key={o.slug} href={'/' + o.slug} className="service-card block rounded-xl border border-white/8 bg-panel p-6">
               <p className="text-base font-semibold">IT Company in {o.shortName}</p>
-              <p className="mt-2 text-sm text-mute">Software, Bellvix OS ERP, Zoho Books and UAE e-invoicing for {o.emirate} businesses.</p>
+              <p className="mt-2 text-sm text-mute">Bellvix OS ERP, UAE e-invoicing and Zoho Books for {o.emirate} businesses.</p>
               <span className="mt-4 inline-block text-sm font-semibold text-cyan">View {o.emirate} page →</span>
             </a>
           ))}

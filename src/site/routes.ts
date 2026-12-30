@@ -82,7 +82,7 @@ const categoryRoutes: Route[] = categories.map((c) => ({
   og: c.slug === 'ai-automation' ? 'whatsapp' : 'services',
   schema: ['Service'],
   faqs: c.faqs.length ? c.faqs : undefined,
-  priority: c.slug === 'engineering' ? 0.4 : 0.8,
+  priority: ['web-commerce', 'brand-marketing'].includes(c.slug) ? 0.5 : 0.8,
   changefreq: 'monthly',
   serviceType: c.name,
   summary: c.description,
@@ -123,9 +123,9 @@ const locationRoutes: Route[] = locations.map((loc) => ({
   faqs: loc.faqs,
   priority: 0.85,
   changefreq: 'monthly',
-  serviceType: `IT, software, ERP and UAE e-invoicing services for ${loc.emirate}`,
+  serviceType: `ERP, UAE e-invoicing and Zoho Books services for ${loc.emirate}`,
   areaServed: loc.areaServedName,
-  summary: `IT company serving ${loc.emirate}: custom software, Bellvix OS ERP, UAE e-invoicing 2027, Einvix, Zoho Books and WhatsApp automation.`,
+  summary: `IT company serving ${loc.emirate}: Bellvix OS ERP, UAE e-invoicing 2027, Einvix and Zoho Books.`,
   cta: 'talk',
 }))
 
@@ -151,17 +151,17 @@ export const routes: Route[] = [
   {
     path: '/',
     page: 'home',
-    title: 'Bellvix Technologies | IT, Software, AI & Digital in the UAE',
+    title: 'Bellvix | ERP, E-Invoicing & Zoho Books in the UAE',
     description:
-      'UAE IT company for custom software, Bellvix OS ERP, UAE e-invoicing 2027, Einvix, Zoho Books setup & support, AI and WhatsApp automation.',
-    h1: 'Building smarter businesses for a changing world.',
+      'ERP with Bellvix OS, UAE e-invoicing 2027 implementation, and Zoho Books setup and support, delivered by our own team in the UAE and India.',
+    h1: 'ERP, e-invoicing and Zoho Books for UAE businesses.',
     crumbs: [],
     og: 'default',
     schema: ['ProfessionalService'],
     faqs: homeFaqs,
     priority: 1,
     changefreq: 'weekly',
-    summary: 'Home: UAE IT partner for Bellvix OS ERP, UAE e-invoicing 2027, Einvix, Zoho Books, custom software and WhatsApp automation.',
+    summary: 'Home: UAE business systems company for ERP with Bellvix OS, UAE e-invoicing 2027 and Zoho Books.',
     cta: 'talk',
   },
   {
@@ -203,7 +203,7 @@ export const routes: Route[] = [
     page: 'about',
     title: 'About Bellvix Technologies FZE',
     description:
-      'Bellvix Technologies FZE is a UAE technology company in the UAQ Free Trade Zone. Our vision, mission, how we work and our UAE + India delivery model.',
+      'Bellvix Technologies FZE is a UAE business systems company in UAQ Free Trade Zone for ERP, e-invoicing and Zoho Books, with its own team in the UAE and India.',
     h1: 'About Bellvix Technologies',
     crumbs: [home, { name: 'About', path: '/about' }],
     og: 'default',
@@ -216,16 +216,16 @@ export const routes: Route[] = [
   {
     path: '/services',
     page: 'servicesHub',
-    title: 'IT, Software, AI & Digital Services in the UAE',
+    title: 'ERP, E-Invoicing & Zoho Books Services in the UAE',
     description:
-      'UAE IT services: consulting, custom software, AI & WhatsApp bots, Bellvix OS ERP, UAE e-invoicing 2027, Einvix, Zoho Books, websites and brand.',
-    h1: 'Technology services for every stage of your business',
+      'Bellvix OS ERP, UAE e-invoicing 2027 and Zoho Books services, supported by custom software, integrations and automation.',
+    h1: 'ERP, e-invoicing and Zoho Books services',
     crumbs: [home, servicesCrumb],
     og: 'services',
     schema: ['CollectionPage'],
     priority: 0.9,
     changefreq: 'monthly',
-    summary: 'Services hub listing all 8 pillars, UAE e-invoicing 2027, Einvix and Zoho Books partner services.',
+    summary: 'Services hub: core ERP, UAE e-invoicing and Zoho Books services, plus supporting custom software, integration and automation.',
     cta: 'talk',
   },
   ...categoryRoutes,
@@ -429,6 +429,9 @@ export function findRoute(path: string): Route {
   const p = normalisePath(path)
   if (p === '/services/business-systems/uae-e-invoicing-integration') {
     return routes.find((r) => r.path === '/e-invoicing-uae') ?? notFoundRoute
+  }
+  if (p === '/services/engineering') {
+    return routes.find((r) => r.path === '/services') ?? notFoundRoute
   }
   return routes.find((r) => r.path === p) ?? notFoundRoute
 }

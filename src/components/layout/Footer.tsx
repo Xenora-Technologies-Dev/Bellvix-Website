@@ -32,7 +32,7 @@ export function Footer() {
             <Logo className="h-10 w-auto" />
           </a>
           <p className="mt-6 max-w-sm text-sm leading-relaxed text-mute">
-            {company.heroLine} IT consulting, software, AI and automation, Bellvix OS and digital growth, from the UAE.
+            {company.heroLine} ERP with Bellvix OS, UAE e-invoicing and Zoho Books, delivered by our own team in the UAE and India.
           </p>
           <div className="mt-6 flex items-center gap-3">
             {socialLinks.map((link) => (

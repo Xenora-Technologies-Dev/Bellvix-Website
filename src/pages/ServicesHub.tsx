@@ -1,6 +1,6 @@
 import { categories } from '../content/services'
 import { CtaBand } from '../components/sections/CtaBand'
-import { Steps } from '../components/sections/common'
+import { CoreServicesGrid, Steps } from '../components/sections/common'
 import { howWeWork } from '../content/company'
 import { Button } from '../components/ui/Button'
 import { FaqList } from '../components/ui/FaqList'
@@ -12,44 +12,23 @@ import { homeFaqs } from '../content/faqs'
 import type { Route } from '../site/routes'
 
 export default function ServicesHub({ route }: { route: Route }) {
-  const main = categories.filter((c) => c.slug !== 'engineering')
-  const eng = categories.find((c) => c.slug === 'engineering')
   return (
     <>
       <PageHero
         crumbs={route.crumbs}
         eyebrow="Services"
         title={route.h1}
-        intro="Eight pillars, one team: from IT strategy and software to AI, compliance, websites and brand. Pick one service or combine them."
+        intro="We focus on ERP with Bellvix OS, UAE e-invoicing and Zoho Books. Custom software, integrations and automation support those systems, and our own team in the UAE and India delivers the work."
         actions={<Button href="/contact" arrow>Talk to us</Button>}
       />
-      <Section border={false}>
+      <Section border={false} eyebrow="Core services" title="What we focus on.">
+        <CoreServicesGrid />
+      </Section>
+      <Section eyebrow="Supporting services" title="Services that extend and connect your systems.">
         <div className="grid gap-5 lg:grid-cols-2">
-          {main.slice(0, 3).map((c) => (
+          {categories.map((c) => (
             <CategoryCard key={c.slug} slug={c.slug} />
           ))}
-          <Reveal>
-            <a href="/bellvix-os" className="gradient-border service-card flex h-full flex-col rounded-xl p-7">
-              <div className="flex items-start justify-between">
-                <span className="font-mono text-xs tracking-[0.16em] text-faint">04</span>
-                <IconTile name="layers" />
-              </div>
-              <h2 className="mt-5 text-2xl font-bold">Bellvix OS</h2>
-              <p className="mt-2 text-mute">The company operating system: ERP, CRM, HRMS, project management and AI in one platform, e-invoicing ready.</p>
-              <ul className="mt-5 flex flex-wrap gap-2 text-xs text-mute">
-                {['ERP', 'CRM', 'HRMS', 'Project Management', 'AI', 'WhatsApp Assistant', 'Van sales'].map((t) => (
-                  <li key={t} className="rounded-full border border-white/10 px-2.5 py-1">
-                    {t}
-                  </li>
-                ))}
-              </ul>
-              <span className="mt-6 text-sm font-semibold text-cyan">Explore Bellvix OS →</span>
-            </a>
-          </Reveal>
-          {main.slice(3).map((c) => (
-            <CategoryCard key={c.slug} slug={c.slug} />
-          ))}
-          {eng ? <CategoryCard slug={eng.slug} /> : null}
         </div>
       </Section>
       <Section eyebrow="Process" title="How every engagement runs.">

@@ -68,7 +68,7 @@ function rss(): string {
     `    <title>${xmlEsc(`${company.name} Insights`)}</title>`,
     `    <link>${SITE_URL}/insights</link>`,
     `    <atom:link href="${SITE_URL}${FEEDS.rss}" rel="self" type="application/rss+xml" />`,
-    '    <description>Practical guides from the Bellvix Team on UAE e-invoicing, ERP, automation and digital growth.</description>',
+    '    <description>Practical guides from the Bellvix Team on UAE e-invoicing, ERP and Zoho Books.</description>',
     '    <language>en-ae</language>',
     `    <copyright>${xmlEsc(company.legalName)}</copyright>`,
     `    <lastBuildDate>${rfc822(maxDate(items))}</lastBuildDate>`,

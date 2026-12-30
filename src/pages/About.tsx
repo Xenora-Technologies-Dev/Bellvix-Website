@@ -28,7 +28,7 @@ export default function About({ route }: { route: Route }) {
         </div>
       </Section>
       <WhyAndHow />
-      <Section eyebrow="Delivery model" title="UAE headquarters, with an engineering team in India.">
+      <Section eyebrow="Delivery model" title="Our own team in the UAE and India delivers the work." intro={company.delivery}>
         <div className="grid gap-5 md:grid-cols-2">
           <div className="rounded-xl border border-white/8 bg-panel p-7">
             <h3 className="text-lg font-semibold">UAE headquarters</h3>
@@ -39,7 +39,7 @@ export default function About({ route }: { route: Route }) {
           <div className="rounded-xl border border-white/8 bg-panel p-7">
             <h3 className="text-lg font-semibold">India: offshore development centre</h3>
             <p className="mt-3 text-sm leading-relaxed text-mute">
-              Our offshore development centre (ODC) team is based in India. It can work as a dedicated, Bellvix-managed team for your products, with the engagement model agreed mutually.
+              Our engineering team in India builds, integrates and supports the systems we deliver. The same offshore development centre (ODC) can also work as a dedicated, Bellvix-managed team for your products, with the engagement model agreed mutually.
             </p>
             <a href="/services/technology-consulting/offshore-development-centre" className="mt-4 inline-block text-sm font-semibold text-cyan hover:text-ink">
               About our ODC →

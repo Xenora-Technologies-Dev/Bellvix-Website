@@ -16,14 +16,12 @@ const topicFor: Record<string, string> = {
   'business-systems': 'UAE e-invoicing',
   'web-commerce': 'Website & e-commerce',
   'brand-marketing': 'Brand & digital marketing',
-  engineering: 'Engineering & industrial',
 }
 
 export default function ServiceCategory({ route }: { route: Route }) {
   const c = categoryBySlug(route.slug ?? '')
   if (!c) return null
   const cs = c.caseStudy ? caseStudyBySlug(c.caseStudy) : undefined
-  const minimal = c.slug === 'engineering'
   return (
     <>
       <PageHero
@@ -42,7 +40,7 @@ export default function ServiceCategory({ route }: { route: Route }) {
           </>
         }
       />
-      <Section border={false} eyebrow="What we offer" title={minimal ? undefined : `${c.name} services`}>
+      <Section border={false} eyebrow="What we offer" title={`${c.name} services`}>
         <div className="grid gap-5 md:grid-cols-2">
           {c.subservices.map((s, i) => (
             <Reveal key={s.id} delay={(i % 2) * 70}>
@@ -86,7 +84,7 @@ export default function ServiceCategory({ route }: { route: Route }) {
           </a>
         </Section>
       ) : null}
-      <Section eyebrow="Related" title={minimal ? 'Explore more' : 'Keep exploring'}>
+      <Section eyebrow="Related" title="Keep exploring">
         <ul className="flex flex-wrap gap-3">
           {c.related.map((l) => (
             <li key={l.href}>

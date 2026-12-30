@@ -93,19 +93,13 @@ function localBusiness(route: Route) {
     parentOrganization: { '@id': ORG_ID },
     sameAs: sameAsUrls(),
     knowsAbout: [
-      'IT consulting',
-      'Custom software development',
-      'Mobile app development',
-      'AI agents',
-      'WhatsApp chatbot development',
       'ERP software',
       'UAE e-invoicing 2027',
       'Einvix e-invoice-only software',
       'Zoho Books UAE partner',
-      'Website development',
-      'E-commerce development',
-      'Branding',
-      'Digital marketing',
+      'ERP integration',
+      'Custom software development',
+      'Workflow automation',
     ],
   }
 }

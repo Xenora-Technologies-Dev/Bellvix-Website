@@ -1,8 +1,8 @@
 export const whyBellvix = [
+  { name: 'Our own team', text: 'Our own team in the UAE and India delivers your project, from discovery to support.' },
   { name: 'Business-first', text: 'Technology that solves problems instead of creating new ones.' },
   { name: 'Built for scale', text: 'Designed for the business you are growing into, not just today.' },
-  { name: 'AI-ready thinking', text: 'We look for AI where it gives a real advantage, and skip it where it does not.' },
-  { name: 'End-to-end', text: 'From strategy and build through to marketing and support, with one team.' },
+  { name: 'UAE compliance focus', text: 'ERP, e-invoicing and accounting work planned around UAE VAT and e-invoicing requirements.' },
 ]
 
 export const howWeWork = [

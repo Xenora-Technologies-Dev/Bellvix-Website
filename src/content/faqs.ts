@@ -3,7 +3,7 @@ import type { Faq } from './types'
 export const homeFaqs: Faq[] = [
   {
     q: 'What does Bellvix Technologies do?',
-    a: 'Bellvix Technologies is a UAE-based technology partner. We provide IT consulting, custom software and mobile apps, AI and WhatsApp automation, UAE e-invoicing readiness (including Einvix for legacy/offline software), Zoho Books UAE setup and support, websites and digital marketing, and we build Bellvix OS, our company operating system.',
+    a: 'Bellvix Technologies is a UAE business systems company. We focus on ERP with Bellvix OS, UAE e-invoicing readiness (including Einvix for legacy and offline software), and Zoho Books setup and support. We also provide custom software, integrations and automation that extend and connect these systems.',
   },
   {
     q: 'Where is Bellvix Technologies located and which emirates do you serve?',
@@ -20,6 +20,10 @@ export const homeFaqs: Faq[] = [
   {
     q: 'Is Bellvix an approved Zoho Books partner in the UAE?',
     a: 'Yes. Bellvix Technologies FZE is an approved Zoho Books reseller partner in the UAE. We handle Zoho Books subscriptions, setup, data migration, UAE e-invoicing configuration, training and ongoing support at zohosupport@bellvix.com.',
+  },
+  {
+    q: 'Who delivers the work at Bellvix?',
+    a: 'Our own team in the UAE and India delivers the work. Bellvix is headquartered in the UAE, and our engineering team in India builds and supports the systems we implement.',
   },
   {
     q: 'Do you build WhatsApp chatbots?',

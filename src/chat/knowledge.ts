@@ -39,6 +39,14 @@ const intents: Intent[] = [
     }),
   },
   {
+    id: 'team',
+    match: /(subcontract|in-?house team|own team|who (does|delivers|builds|develops)|your team|delivery team)/i,
+    answer: () => ({
+      text: `${company.delivery} Bellvix is headquartered in the UAE, and our engineering team in India builds and supports the systems we implement.`,
+      links: [{ label: 'About Bellvix', href: '/about' }],
+    }),
+  },
+  {
     id: 'zoho',
     match: /(zoho|zoho books|zohosupport)/i,
     answer: () => ({
@@ -132,12 +140,11 @@ const intents: Intent[] = [
   { id: 'brand', match: /\b(brand\w*|marketing|logo|social media|ads|advertising|ui|ux|design)\b/i, answer: () => catAnswer('brand-marketing', 'Branding & marketing') },
   { id: 'software', match: /(software|\bapps?\b|mobile|ios|android|portal|\bapi\b|integration|backend|develop\w*|custom|system)/i, answer: () => catAnswer('software-development', 'Custom software') },
   { id: 'consulting', match: /\b(consult\w*|cloud|it services?|it support|roadmap|strategy|infrastructure)\b/i, answer: () => catAnswer('technology-consulting', 'Something else') },
-  { id: 'engineering', match: /\bengineering\b/i, answer: () => catAnswer('engineering', 'Something else') },
   {
     id: 'cases',
     match: /(case stud|portfolio|clients?|customers?|your work|examples?|projects? you|cliniqflow|remindiq|references?)/i,
     answer: () => ({
-      text: `Two recent builds (client names stay private by design):\n${caseStudies.map((c) => `• ${c.name}: ${c.summary}`).join('\n')}`,
+      text: `Recent builds (client names stay private by design):\n${caseStudies.map((c) => `• ${c.name}: ${c.summary}`).join('\n')}`,
       links: caseStudies.map((c) => ({ label: c.name, href: `/case-studies/${c.slug}` })),
       lead: 'Custom software',
     }),
@@ -164,8 +171,13 @@ const intents: Intent[] = [
     id: 'services',
     match: /\b(services?|what do you (do|offer)|offer|help with)\b/i,
     answer: () => ({
-      text: `Bellvix covers: ${categories.map((c) => c.name).join(', ')}, plus Bellvix OS, our company operating system. What are you looking to solve?`,
-      links: [{ label: 'All services', href: '/services' }],
+      text: `Bellvix focuses on three core services: ERP with Bellvix OS, UAE e-invoicing, and Zoho Books setup and support. We also provide custom software, integrations and automation around those systems. What are you looking to solve?`,
+      links: [
+        { label: 'Bellvix OS', href: '/bellvix-os' },
+        { label: 'E-invoicing', href: '/e-invoicing-uae' },
+        { label: 'Zoho Books', href: '/zoho-books-uae' },
+        { label: 'All services', href: '/services' },
+      ],
     }),
   },
   {
@@ -186,6 +198,7 @@ export const chipAnswers: Record<string, string> = {
   'WhatsApp bot': 'WhatsApp chatbot',
   'AI & automation': 'AI and automation',
   'E-invoicing 2027': 'e-invoicing 2027',
+  'Zoho Books': 'Zoho Books',
   'Talk to a human': 'talk to a human',
 }
 

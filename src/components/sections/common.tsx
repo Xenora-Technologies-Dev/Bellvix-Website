@@ -2,35 +2,68 @@ import { ArrowUpRight } from 'lucide-react'
 import { caseStudies } from '../../content/caseStudies'
 import { aspPositioning, einvoicingMilestones, einvoicingSources } from '../../content/einvoicing'
 import { industries } from '../../content/industries'
-import { pillars } from '../../content/services'
+import { coreServices, otherServices, supportServices } from '../../content/services'
 import { Icon, IconTile } from '../ui/Icon'
 import { Reveal } from '../ui/Reveal'
 import { Section, Bullets } from '../ui/Section'
 import { Button } from '../ui/Button'
 import { howWeWork, whyBellvix } from '../../content/company'
 
-export function PillarsGrid() {
+export function CoreServicesGrid() {
   return (
-    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-      {pillars.map((p, i) => (
-        <Reveal key={p.href} delay={(i % 4) * 60}>
-          <a
-            href={p.href}
-            className={`service-card group flex h-full flex-col rounded-xl border p-6 ${p.featured ? 'gradient-border' : 'border-white/8 bg-panel'}`}
-          >
+    <div className="grid gap-5 lg:grid-cols-3">
+      {coreServices.map((s, i) => (
+        <Reveal key={s.href} delay={i * 60}>
+          <a href={s.href} className="service-card group flex h-full flex-col rounded-xl border border-white/8 bg-panel p-7">
             <div className="flex items-start justify-between">
-              <span className="font-mono text-xs tracking-[0.16em] text-faint">{p.number}</span>
-              <IconTile name={p.icon} />
+              <span className="font-mono text-xs tracking-[0.16em] text-faint">0{i + 1}</span>
+              <IconTile name={s.icon} />
             </div>
-            <h3 className="mt-6 text-lg font-semibold tracking-tight">{p.name}</h3>
-            <p className="mt-2 flex-1 text-sm leading-relaxed text-mute">{p.short}</p>
-            <span className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-ink/90 group-hover:text-cyan">
-              {p.featured ? 'Explore Bellvix OS' : 'Learn more'} <ArrowUpRight size={15} aria-hidden="true" />
+            <h3 className="mt-6 text-2xl font-bold tracking-tight">{s.name}</h3>
+            <p className="mt-3 text-sm leading-relaxed text-mute">{s.short}</p>
+            <div className="flex-1">
+              <Bullets items={s.points} className="mt-5" />
+            </div>
+            <span className="mt-6 inline-flex items-center gap-1 text-sm font-semibold text-cyan group-hover:text-ink">
+              {s.cta} <ArrowUpRight size={15} aria-hidden="true" />
             </span>
           </a>
         </Reveal>
       ))}
     </div>
+  )
+}
+
+export function SupportServicesGrid() {
+  return (
+    <>
+      <div className="grid gap-4 md:grid-cols-3">
+        {supportServices.map((s, i) => (
+          <Reveal key={s.href} delay={i * 60}>
+            <a href={s.href} className="service-card group flex h-full flex-col rounded-xl border border-white/8 bg-panel p-6">
+              <Icon name={s.icon} className="text-cyan" size={20} />
+              <h3 className="mt-4 text-lg font-semibold tracking-tight">{s.name}</h3>
+              <p className="mt-2 flex-1 text-sm leading-relaxed text-mute">{s.short}</p>
+              <span className="mt-5 inline-flex items-center gap-1 text-sm font-semibold text-ink/90 group-hover:text-cyan">
+                Learn more <ArrowUpRight size={15} aria-hidden="true" />
+              </span>
+            </a>
+          </Reveal>
+        ))}
+      </div>
+      <div className="mt-10 border-t border-white/8 pt-6">
+        <p className="text-xs font-semibold tracking-[0.16em] text-faint uppercase">Also available</p>
+        <ul className="mt-3 flex flex-wrap gap-x-8 gap-y-2">
+          {otherServices.map((c) => (
+            <li key={c.slug}>
+              <a href={`/services/${c.slug}`} className="text-sm text-mute hover:text-cyan">
+                {c.name} →
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </>
   )
 }
 
