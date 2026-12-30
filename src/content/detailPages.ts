@@ -91,32 +91,32 @@ export const whatsappFaqs: Faq[] = [
 ]
 
 export const einvoicingSteps = [
-  { name: 'Readiness review', text: 'We review your ERP or billing system, invoice data and processes against the e-invoicing requirements.' },
-  { name: 'Data clean-up', text: 'Customer, supplier, product and tax data is corrected and completed so invoices validate.' },
-  { name: 'ASP connection', text: 'We connect your system to the Accredited Service Provider you appoint.' },
-  { name: 'End-to-end testing', text: 'Invoices are tested from creation to submission before your deadline.' },
-  { name: 'Go-live support', text: 'We stay on through go-live and fix issues as they appear.' },
+  { n: '01', name: 'Readiness gap analysis', text: 'We audit your current ERP, accounting or billing software, invoice fields, TRNs and tax rules against UAE e-invoicing requirements.' },
+  { n: '02', name: 'ASP appointment & EmaraTax registration', text: 'We work with accredited ASPs and guide your e-invoicing registration and ASP appointment per TRN on the EmaraTax portal.' },
+  { n: '03', name: 'Data cleanup & software setup', text: 'We fix missing customer/supplier TRNs and tax categories, then configure your ERP, Zoho Books, Bellvix OS or Einvix.' },
+  { n: '04', name: 'End-to-end testing', text: 'We test tax invoices, credit notes and status responses with your appointed ASP well ahead of your mandatory deadline.' },
+  { n: '05', name: 'Go-live & ongoing assistance', text: 'Your team goes live with training and ongoing Bellvix support for operational queries and compliance updates.' },
 ]
 
 export const einvoicingFaqs: Faq[] = [
   {
-    q: 'When does UAE e-invoicing become mandatory?',
-    a: 'In phases. Businesses with revenue of AED 50 million or more must appoint an Accredited Service Provider by 30 October 2026 and comply from 1 January 2027. Businesses below AED 50 million must appoint one by 31 March 2027 and comply from 1 July 2027. Government entities follow from 1 October 2027.',
+    q: 'When does UAE e-invoicing become mandatory in 2027?',
+    a: 'Under Ministerial Decision No. 244 of 2025 (amended by Ministerial Resolution No. 66 of 2026), businesses with revenue of AED 50 million or more must comply from 1 January 2027 (ASP appointment deadline 30 October 2026). Businesses below AED 50 million must appoint an ASP by 31 March 2027 and comply from 1 July 2027. Government entities appoint by 31 March 2027 and comply from 1 October 2027.',
   },
   {
-    q: 'Is Bellvix an Accredited Service Provider?',
-    a: 'No. Bellvix is not an Accredited Service Provider (ASP). We get your ERP or billing system e-invoicing ready and connect it to the ASP you appoint, then test the full flow.',
+    q: 'Is Bellvix an Accredited Service Provider (ASP)?',
+    a: 'No. Bellvix is not an ASP. We work with accredited ASPs, guide your EmaraTax registration and ASP appointment, implement e-invoicing in your software (or deploy Einvix) and test end to end.',
   },
   {
-    q: 'Does my current ERP need to be replaced?',
-    a: 'Not necessarily. Many systems can be made ready through data clean-up and an integration with your ASP. If your current software cannot support it, Bellvix OS is e-invoicing ready and we can migrate your data.',
+    q: 'What is Einvix by Bellvix?',
+    a: 'Einvix is our in-house e-invoice-only software built for UAE businesses using legacy or offline accounting and billing software. It lets you issue UAE e-invoices without replacing your existing system.',
   },
   {
-    q: 'What should we do first?',
-    a: 'Confirm which phase applies to you based on revenue, choose and appoint an Accredited Service Provider before your deadline, and review your invoice data. We can run the readiness review and data clean-up in parallel.',
+    q: 'Can you help us register and appoint our ASP on EmaraTax?',
+    a: 'Yes. We guide your team through e-invoicing registration and Accredited Service Provider linking on the FTA EmaraTax portal for each TRN.',
   },
   {
-    q: 'Where do these dates come from?',
-    a: 'From Ministerial Decision No. 244 of 2025, Ministerial Decision No. 66 of 2026 and the UAE Ministry of Finance e-invoicing guidelines. Always confirm your obligations with the Ministry of Finance or your tax adviser.',
+    q: 'Do we have to replace our current ERP or Zoho Books?',
+    a: 'Not necessarily. We integrate existing ERPs and Zoho Books directly with your appointed ASP, offer Einvix for legacy or offline billing tools, or deploy Bellvix OS if you are ready for a full e-invoicing-ready ERP.',
   },
 ]

@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { aiNote, editions, everyEditionIncludes, extensions, osFaqs, osModules, osSummary } from '../content/bellvixOs'
+import { caseStudies } from '../content/caseStudies'
 import { CtaBand } from '../components/sections/CtaBand'
 import { EInvoicingTimeline } from '../components/sections/common'
 import { OsAgeing, OsBuyingToCash, OsCashCycle, OsDashboard, OsDocument, OsEInvoicing, OsProfitSplit, type DocKind } from '../components/mockups/os'
@@ -169,6 +170,19 @@ export default function OsOverview({ route }: { route: Route }) {
           <div className="lg:col-span-5">
             <EInvoicingTimeline compact />
           </div>
+        </div>
+      </Section>
+
+      <Section eyebrow="Implementations" title="Bellvix OS case studies across UAE industries." intro="Anonymous implementations showing real features rolled out for UAE distribution, wholesale and workshop teams.">
+        <div className="grid gap-5 lg:grid-cols-3">
+          {caseStudies.filter((c) => c.slug.startsWith('bellvix-os-')).map((c) => (
+            <a key={c.slug} href={'/case-studies/' + c.slug} className="service-card flex h-full flex-col rounded-xl border border-white/8 bg-panel p-6">
+              <p className="text-xs font-semibold tracking-[0.16em] text-cyan uppercase">{c.tags[1]}</p>
+              <h3 className="mt-3 text-xl font-bold">{c.name}</h3>
+              <p className="mt-2 flex-1 text-sm leading-relaxed text-mute">{c.summary}</p>
+              <span className="mt-5 inline-block text-sm font-semibold text-cyan">Read case study →</span>
+            </a>
+          ))}
         </div>
       </Section>
 

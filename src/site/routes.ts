@@ -2,7 +2,9 @@ import { caseStudies } from '../content/caseStudies'
 import { categories } from '../content/services'
 import { osFaqs } from '../content/bellvixOs'
 import { homeFaqs } from '../content/faqs'
-import { article } from '../content/insights'
+import { articles } from '../content/insights'
+import { locations } from '../content/locations'
+import { zohoBooksFaqs } from '../content/zohoBooks'
 import { odcFaqs, whatsappFaqs, einvoicingFaqs } from '../content/detailPages'
 import type { Faq } from '../content/types'
 
@@ -14,6 +16,8 @@ export type PageKey =
   | 'odc'
   | 'whatsappBot'
   | 'einvoicing'
+  | 'zohoBooks'
+  | 'location'
   | 'osOverview'
   | 'osEditions'
   | 'caseStudiesHub'
@@ -54,6 +58,7 @@ export type Route = {
   priority: number
   changefreq: 'weekly' | 'monthly' | 'yearly'
   serviceType?: string
+  areaServed?: string
   /** One line used in llms.txt */
   summary: string
   article?: { published: string; modified: string; author: string }
@@ -94,10 +99,51 @@ const caseRoutes: Route[] = caseStudies.map((c) => ({
   crumbs: [home, csCrumb, { name: c.name, path: `/case-studies/${c.slug}` }],
   og: 'case-studies',
   schema: ['Article'],
-  priority: 0.7,
+  priority: 0.75,
   changefreq: 'monthly',
   summary: c.summary,
-  article: { published: '2026-10-19', modified: '2026-10-19', author: 'Bellvix Team' },
+  article: {
+    published: c.slug.startsWith('bellvix-os-') ? '2026-12-30' : '2026-10-19',
+    modified: '2026-12-30',
+    author: 'Bellvix Team',
+  },
+  cta: c.slug.startsWith('bellvix-os-') ? 'demo' : 'talk',
+}))
+
+const locationRoutes: Route[] = locations.map((loc) => ({
+  path: `/${loc.slug}`,
+  page: 'location',
+  slug: loc.slug,
+  title: loc.title,
+  description: loc.description,
+  h1: loc.h1,
+  crumbs: [home, { name: `IT Company in ${loc.shortName}`, path: `/${loc.slug}` }],
+  og: 'services',
+  schema: ['ProfessionalService', 'Service'],
+  faqs: loc.faqs,
+  priority: 0.85,
+  changefreq: 'monthly',
+  serviceType: `IT, software, ERP and UAE e-invoicing services for ${loc.emirate}`,
+  areaServed: loc.areaServedName,
+  summary: `IT company serving ${loc.emirate}: custom software, Bellvix OS ERP, UAE e-invoicing 2027, Einvix, Zoho Books and WhatsApp automation.`,
+  cta: 'talk',
+}))
+
+const insightRoutes: Route[] = articles.map((a) => ({
+  path: `/insights/${a.slug}`,
+  page: 'article',
+  slug: a.slug,
+  title: a.title,
+  description: a.description,
+  h1: a.h1,
+  crumbs: [home, insightsCrumb, { name: a.crumbName, path: `/insights/${a.slug}` }],
+  og: a.og,
+  schema: ['Article'],
+  faqs: a.faqs,
+  priority: 0.8,
+  changefreq: 'monthly',
+  summary: a.description,
+  article: { published: a.published, modified: a.modified, author: a.author },
   cta: 'talk',
 }))
 
@@ -107,7 +153,7 @@ export const routes: Route[] = [
     page: 'home',
     title: 'Bellvix Technologies | IT, Software, AI & Digital in the UAE',
     description:
-      'UAE technology partner for IT consulting, custom software, AI and WhatsApp automation, UAE e-invoicing, websites and Bellvix OS, the company operating system.',
+      'UAE IT company for custom software, Bellvix OS ERP, UAE e-invoicing 2027, Einvix, Zoho Books setup & support, AI and WhatsApp automation.',
     h1: 'Building smarter businesses for a changing world.',
     crumbs: [],
     og: 'default',
@@ -115,7 +161,41 @@ export const routes: Route[] = [
     faqs: homeFaqs,
     priority: 1,
     changefreq: 'weekly',
-    summary: 'Home: who Bellvix is, the 8 service pillars, Bellvix OS, UAE e-invoicing and case studies.',
+    summary: 'Home: UAE IT partner for Bellvix OS ERP, UAE e-invoicing 2027, Einvix, Zoho Books, custom software and WhatsApp automation.',
+    cta: 'talk',
+  },
+  {
+    path: '/e-invoicing-uae',
+    page: 'einvoicing',
+    title: 'UAE E-Invoicing 2027: ASP Setup, ERP & Einvix',
+    description:
+      'UAE e-invoicing 2027 services: readiness gap analysis, EmaraTax ASP appointment, ERP & Zoho integration, and Einvix for legacy/offline systems.',
+    h1: 'UAE e-invoicing 2027: ASP appointment, integration and Einvix',
+    crumbs: [home, { name: 'UAE E-Invoicing 2027', path: '/e-invoicing-uae' }],
+    og: 'einvoicing',
+    schema: ['Service'],
+    faqs: einvoicingFaqs,
+    priority: 0.95,
+    changefreq: 'weekly',
+    serviceType: 'UAE e-invoicing 2027 readiness, EmaraTax ASP appointment and Einvix',
+    summary: 'UAE e-invoicing 2027: verified phased dates, ASP appointment on EmaraTax, ERP integration, gap analysis and Einvix by Bellvix.',
+    cta: 'talk',
+  },
+  {
+    path: '/zoho-books-uae',
+    page: 'zohoBooks',
+    title: 'Zoho Books UAE Partner: Setup, E-Invoicing & Support',
+    description:
+      'Approved Zoho Books reseller partner in the UAE: subscriptions, setup, migration, UAE e-invoicing & EmaraTax ASP linking, training and support.',
+    h1: 'Zoho Books partner in the UAE: setup, e-invoicing and support',
+    crumbs: [home, { name: 'Zoho Books UAE', path: '/zoho-books-uae' }],
+    og: 'services',
+    schema: ['Service'],
+    faqs: zohoBooksFaqs,
+    priority: 0.9,
+    changefreq: 'monthly',
+    serviceType: 'Zoho Books UAE reseller partner, implementation, e-invoicing and support',
+    summary: 'Approved Zoho Books UAE partner: subscriptions, setup, migration, e-invoicing, training and ongoing support (zohosupport@bellvix.com).',
     cta: 'talk',
   },
   {
@@ -138,14 +218,14 @@ export const routes: Route[] = [
     page: 'servicesHub',
     title: 'IT, Software, AI & Digital Services in the UAE',
     description:
-      'Eight service pillars: technology consulting, software and apps, AI and automation, Bellvix OS, business systems and e-invoicing, web, brand and engineering.',
+      'UAE IT services: consulting, custom software, AI & WhatsApp bots, Bellvix OS ERP, UAE e-invoicing 2027, Einvix, Zoho Books, websites and brand.',
     h1: 'Technology services for every stage of your business',
     crumbs: [home, servicesCrumb],
     og: 'services',
     schema: ['CollectionPage'],
     priority: 0.9,
     changefreq: 'monthly',
-    summary: 'Services hub listing all 8 pillars and their sub-services.',
+    summary: 'Services hub listing all 8 pillars, UAE e-invoicing 2027, Einvix and Zoho Books partner services.',
     cta: 'talk',
   },
   ...categoryRoutes,
@@ -184,28 +264,11 @@ export const routes: Route[] = [
     cta: 'talk',
   },
   {
-    path: '/services/business-systems/uae-e-invoicing-integration',
-    page: 'einvoicing',
-    title: 'UAE E-Invoicing Integration for Your ERP',
-    description:
-      'Get your ERP or billing system ready for UAE e-invoicing. Bellvix cleans your data, connects you to your Accredited Service Provider and tests end to end.',
-    h1: 'UAE e-invoicing integration for your ERP or billing system',
-    crumbs: [home, servicesCrumb, { name: 'Business Systems & Compliance', path: '/services/business-systems' }, { name: 'UAE e-invoicing integration', path: '/services/business-systems/uae-e-invoicing-integration' }],
-    og: 'einvoicing',
-    schema: ['Service'],
-    faqs: einvoicingFaqs,
-    priority: 0.9,
-    changefreq: 'monthly',
-    serviceType: 'UAE e-invoicing integration',
-    summary: 'E-invoicing readiness and ASP integration with the official phased dates. Bellvix is not an ASP.',
-    cta: 'talk',
-  },
-  {
     path: '/bellvix-os',
     page: 'osOverview',
     title: 'Bellvix OS: ERP Software for UAE Businesses',
     description:
-      'Bellvix OS is the company operating system: ERP, CRM, HRMS, projects and AI in one platform, e-invoicing ready with VAT and Corporate Tax built in.',
+      'Bellvix OS is the UAE company operating system: ERP, CRM, HRMS, van sales, food wholesale and garage modules, with VAT and e-invoicing readiness.',
     h1: 'Bellvix OS, the company operating system',
     crumbs: [home, osCrumb],
     og: 'bellvix-os',
@@ -213,7 +276,7 @@ export const routes: Route[] = [
     faqs: osFaqs,
     priority: 0.95,
     changefreq: 'weekly',
-    summary: 'Bellvix OS overview: modules, editions, compliance, WhatsApp Assistant, van sales, integrations.',
+    summary: 'Bellvix OS overview: ERP, CRM, HRMS, van sales, garage, food wholesale, editions, UAE compliance and case studies.',
     cta: 'demo',
   },
   {
@@ -235,79 +298,64 @@ export const routes: Route[] = [
   {
     path: '/case-studies',
     page: 'caseStudiesHub',
-    title: 'Case Studies: Software & WhatsApp Automation',
+    title: 'Case Studies: ERP, Software & WhatsApp Automation',
     description:
-      'Anonymous case studies of systems Bellvix has built for UAE businesses: CliniqFlow for a therapy clinic and RemindiQ for a trading group.',
+      'Anonymous UAE case studies: Bellvix OS Van Sales, Garage and Food Wholesale ERP implementations, plus CliniqFlow and RemindiQ.',
     h1: 'Case studies',
     crumbs: [home, csCrumb],
     og: 'case-studies',
     schema: ['CollectionPage'],
-    priority: 0.7,
+    priority: 0.8,
     changefreq: 'monthly',
-    summary: 'Case-study hub.',
+    summary: 'Anonymous UAE case studies across Bellvix OS ERP (Van Sales, Garage, Food Wholesale) and custom WhatsApp systems.',
     cta: 'talk',
   },
   ...caseRoutes,
+  ...locationRoutes,
   {
     path: '/industries',
     page: 'industries',
     title: 'Industries We Serve in the UAE',
     description:
-      'Technology for healthcare and clinics, trading and distribution, retail and e-commerce, professional services and logistics businesses in the UAE.',
+      'Technology for healthcare, food wholesale, FMCG van sales, automotive workshops, retail, professional services and logistics in the UAE.',
     h1: 'Industries we serve',
     crumbs: [home, { name: 'Industries', path: '/industries' }],
     og: 'default',
     schema: ['CollectionPage'],
     priority: 0.6,
     changefreq: 'monthly',
-    summary: 'Industries: healthcare & clinics, trading & distribution, retail & e-commerce, professional services, logistics.',
+    summary: 'Industries: healthcare & clinics, trading & food wholesale, automotive workshops, retail, professional services, logistics.',
     cta: 'talk',
   },
   {
     path: '/insights',
     page: 'insightsHub',
-    title: 'Insights: UAE Technology & Compliance Guides',
+    title: 'Insights: UAE E-Invoicing, ERP & IT Guides',
     description:
-      'Practical guides from the Bellvix Team on UAE e-invoicing, ERP, automation and digital growth.',
+      'Practical guides from the Bellvix Team on UAE e-invoicing 2027, EmaraTax ASP appointment, Einvix, Zoho Books, van sales ERP and UAE IT partners.',
     h1: 'Insights',
     crumbs: [home, insightsCrumb],
     og: 'insights',
     schema: ['CollectionPage'],
-    priority: 0.6,
+    priority: 0.7,
     changefreq: 'weekly',
-    summary: 'Articles and guides.',
+    summary: 'Six practical UAE guides on e-invoicing 2027, EmaraTax ASP appointment, Einvix, Zoho Books, van sales ERP and choosing an IT partner.',
     cta: 'talk',
   },
-  {
-    path: '/insights/uae-e-invoicing-guide',
-    page: 'article',
-    slug: article.slug,
-    title: article.title,
-    description: article.description,
-    h1: article.h1,
-    crumbs: [home, insightsCrumb, { name: 'UAE e-invoicing 2027 guide', path: '/insights/uae-e-invoicing-guide' }],
-    og: 'einvoicing',
-    schema: ['Article'],
-    faqs: article.faqs,
-    priority: 0.8,
-    changefreq: 'monthly',
-    summary: 'UAE e-invoicing 2027 guide: phased dates, ASP appointment, what to do now.',
-    article: { published: article.published, modified: article.modified, author: 'Bellvix Team' },
-    cta: 'talk',
-  },
+  ...insightRoutes,
   {
     path: '/contact',
     page: 'contact',
     title: 'Contact Bellvix Technologies',
     description:
-      'Talk to Bellvix: call or WhatsApp +971 50 180 7814, email info@bellvix.com or send an enquiry. Al Shmookh Business Center, UAQ Free Trade Zone, UAE.',
+      'Talk to Bellvix: call or WhatsApp +971 50 180 7814, email info@bellvix.com (Zoho support: zohosupport@bellvix.com). UAQ Free Trade Zone, UAE.',
     h1: 'Contact Bellvix',
     crumbs: [home, { name: 'Contact', path: '/contact' }],
     og: 'default',
     schema: ['ContactPage', 'ProfessionalService'],
     priority: 0.8,
     changefreq: 'yearly',
-    summary: 'Contact form, phone, WhatsApp, email and address.',
+    summary: 'Contact form, phone, WhatsApp, email (info@bellvix.com and zohosupport@bellvix.com) and UAQ address.',
     cta: 'talk',
   },
   {
@@ -379,5 +427,8 @@ export function normalisePath(path: string): string {
 
 export function findRoute(path: string): Route {
   const p = normalisePath(path)
+  if (p === '/services/business-systems/uae-e-invoicing-integration') {
+    return routes.find((r) => r.path === '/e-invoicing-uae') ?? notFoundRoute
+  }
   return routes.find((r) => r.path === p) ?? notFoundRoute
 }

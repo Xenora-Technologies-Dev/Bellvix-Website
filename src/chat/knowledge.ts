@@ -48,18 +48,19 @@ const intents: Intent[] = [
   },
   {
     id: 'einvoicing',
-    match: /(e-?\s?invoic|einvoice|\basp\b|accredited service provider|peppol|\bfta\b|mandatory|2027|ministerial decision)/i,
+    match: /(e-?\s?invoic|einvoice|einvix|\basp\b|accredited service provider|emaratax|peppol|\bfta\b|mandatory|2027|ministerial decision)/i,
     answer: () => ({
       text: [
         'UAE e-invoicing timeline (verified):',
         ...einvoicingMilestones.map((m) => `• ${m.date}: ${m.who}: ${m.what}`),
         '',
         aspPositioning,
+        'For legacy or offline billing software, Einvix by Bellvix is our in-house e-invoice-only software that lets you issue UAE e-invoices without replacing your existing system.',
         `Sources: ${einvoicingSources.join('; ')}.`,
       ].join('\n'),
       links: [
         { label: 'E-invoicing guide', href: '/insights/uae-e-invoicing-guide' },
-        { label: 'E-invoicing integration', href: '/services/business-systems/uae-e-invoicing-integration' },
+        { label: 'E-invoicing integration', href: '/e-invoicing-uae' },
       ],
       lead: 'E-invoicing 2027',
     }),
@@ -92,6 +93,17 @@ const intents: Intent[] = [
         { label: 'Book a demo', href: '/bellvix-os#book-demo' },
       ],
       lead: 'Bellvix OS demo',
+    }),
+  },
+  {
+    id: 'zoho',
+    match: /(zoho|zoho books|zohosupport)/i,
+    answer: () => ({
+      text: 'Bellvix Technologies is an approved Zoho Books reseller partner in the UAE. We handle subscriptions, UAE setup, data migration, Zoho Books e-invoicing and EmaraTax ASP appointment, user training and ongoing support. For Zoho support, email zohosupport@bellvix.com.',
+      links: [
+        { label: 'Zoho Books UAE partner', href: '/zoho-books-uae' },
+        { label: 'Zoho Books e-invoicing guide', href: '/insights/zoho-books-e-invoicing-setup-uae' },
+      ],
     }),
   },
   {

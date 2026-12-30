@@ -5,7 +5,7 @@
  */
 
 /** Content last-reviewed date used as <lastmod> when a page has no own modified date. */
-export const SITE_LASTMOD = '2026-10-19'
+export const SITE_LASTMOD = '2026-12-30'
 
 /** Locales. Add { lang: 'ar-AE', prefix: '/ar' } when Arabic ships; hreflang tags pick it up. */
 export const LOCALES = [{ lang: 'en-AE', prefix: '' }] as const

@@ -54,8 +54,14 @@
   status = 301
 
 [[redirects]]
+  from = "/services/business-systems/uae-e-invoicing-integration"
+  to = "/e-invoicing-uae"
+  status = 301
+  force = true
+
+[[redirects]]
   from = "/services/uae-e-invoicing"
-  to = "/services/business-systems/uae-e-invoicing-integration"
+  to = "/e-invoicing-uae"
   status = 301
 
 [[redirects]]

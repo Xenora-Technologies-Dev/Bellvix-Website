@@ -1,6 +1,6 @@
-import { addressLines, company, mailtoHref, socialLinks, telHref, whatsappHref } from '../../config/company'
+import { addressLines, company, mailtoHref, socialLinks, telHref, whatsappHref, zohoMailtoHref } from '../../config/company'
 import { pillars } from '../../content/services'
-import { companyLinks, osLinks } from '../../site/nav'
+import { companyLinks, locationLinks, osLinks } from '../../site/nav'
 import { Logo } from './Logo'
 
 function SocialIcon({ network }: { network: 'instagram' | 'linkedin' }) {
@@ -74,6 +74,16 @@ export function Footer() {
               </li>
             ))}
           </ul>
+          <p className={`${colHead} mt-8`}>UAE Locations</p>
+          <ul className="mt-4 space-y-2">
+            {locationLinks.map((l) => (
+              <li key={l.href}>
+                <a href={l.href} className={linkCls}>
+                  {l.label}
+                </a>
+              </li>
+            ))}
+          </ul>
           <p className={`${colHead} mt-8`}>Company</p>
           <ul className="mt-4 space-y-2">
             {[{ label: 'Case studies', href: '/case-studies' }, { label: 'Industries', href: '/industries' }, ...companyLinks].map((l) => (
@@ -104,6 +114,9 @@ export function Footer() {
             </a>
             <a href={mailtoHref()} className={`block ${linkCls}`}>
               {company.email}
+            </a>
+            <a href={zohoMailtoHref('Zoho Books support')} className={`block ${linkCls}`}>
+              Zoho support: {company.zohoSupportEmail}
             </a>
           </div>
         </div>

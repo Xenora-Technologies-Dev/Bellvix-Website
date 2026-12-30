@@ -1,4 +1,7 @@
-import { company } from '../config/company'
+import { company, whatsappHref } from '../config/company'
+import { einvix } from '../content/einvoicing'
+import { locations } from '../content/locations'
+import { ZOHO_SUPPORT_EMAIL } from '../content/zohoBooks'
 import { osModules, editions } from '../content/bellvixOs'
 import { homeFaqs } from '../content/faqs'
 import { CtaBand } from '../components/sections/CtaBand'
@@ -35,6 +38,9 @@ export default function Home() {
               </Button>
               <Button href="/bellvix-os" variant="secondary">
                 Explore Bellvix OS
+              </Button>
+              <Button href={whatsappHref('Hello Bellvix, I would like to discuss a project.')} variant="ghost" target="_blank" rel="noopener noreferrer">
+                WhatsApp us
               </Button>
             </div>
           </div>
@@ -100,12 +106,42 @@ export default function Home() {
       <Section id="e-invoicing" eyebrow="UAE e-invoicing" title="E-invoicing becomes mandatory in phases from 1 January 2027." intro="Bellvix makes your ERP or billing system e-invoicing ready and connects it to your Accredited Service Provider, so you comply on time.">
         <EInvoicingTimeline />
         <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-          <Button href="/services/business-systems/uae-e-invoicing-integration" arrow>
+          <Button href="/e-invoicing-uae" arrow>
             E-invoicing integration
           </Button>
           <Button href="/insights/uae-e-invoicing-guide" variant="secondary">
             Read the 2027 guide
           </Button>
+        </div>
+        <div className="mt-10 grid gap-5 lg:grid-cols-2">
+          <div className="gradient-border flex h-full flex-col rounded-xl p-7">
+            <p className="text-xs font-semibold tracking-[0.18em] text-cyan uppercase">{einvix.byline}</p>
+            <h3 className="mt-3 text-2xl font-bold">E-invoice-only software for legacy & offline tools</h3>
+            <p className="mt-3 flex-1 text-sm leading-relaxed text-mute">{einvix.summary}</p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Button href="/e-invoicing-uae#einvix" arrow>
+                Explore Einvix
+              </Button>
+              <Button href="/insights/e-invoicing-legacy-offline-software-uae" variant="ghost">
+                Legacy software guide →
+              </Button>
+            </div>
+          </div>
+          <div className="flex h-full flex-col rounded-xl border border-white/8 bg-panel p-7">
+            <p className="text-xs font-semibold tracking-[0.18em] text-cyan uppercase">Approved UAE Reseller Partner</p>
+            <h3 className="mt-3 text-2xl font-bold">Zoho Books setup, e-invoicing & support</h3>
+            <p className="mt-3 flex-1 text-sm leading-relaxed text-mute">
+              Arrange your Zoho Books subscription through Bellvix with UAE VAT setup, data migration, Zoho e-invoicing and EmaraTax ASP appointment, user training and ongoing partner support ({ZOHO_SUPPORT_EMAIL}).
+            </p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Button href="/zoho-books-uae" variant="secondary" arrow>
+                Zoho Books UAE partner
+              </Button>
+              <Button href="/insights/zoho-books-e-invoicing-setup-uae" variant="ghost">
+                Setup guide →
+              </Button>
+            </div>
+          </div>
         </div>
       </Section>
 
@@ -118,6 +154,20 @@ export default function Home() {
       </Section>
 
       <WhyAndHow />
+
+      <Section eyebrow="UAE coverage" title="Serving businesses across the UAE." intro="Registered in Umm Al Quwain Free Trade Zone, serving clients across Dubai, Sharjah, Ajman and UAQ.">
+        <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {locations.map((loc) => (
+            <li key={loc.slug}>
+              <a href={'/' + loc.slug} className="service-card block h-full rounded-xl border border-white/8 bg-panel p-5">
+                <p className="text-base font-semibold">IT Company in {loc.shortName}</p>
+                <p className="mt-2 text-xs leading-relaxed text-mute">Software, Bellvix OS ERP, Zoho Books and UAE e-invoicing 2027.</p>
+                <span className="mt-4 inline-block text-xs font-semibold text-cyan">Explore {loc.emirate} →</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </Section>
 
       <FaqList faqs={homeFaqs} intro="Short answers about Bellvix, Bellvix OS and how we work." />
       <CtaBand />

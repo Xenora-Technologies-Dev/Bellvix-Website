@@ -64,7 +64,20 @@ function website() {
   }
 }
 
-function localBusiness() {
+function localBusiness(route: Route) {
+  const areaServed = route.areaServed
+    ? [
+        { '@type': 'City', name: route.areaServed },
+        { '@type': 'Country', name: 'United Arab Emirates' },
+      ]
+    : [
+        { '@type': 'City', name: 'Dubai' },
+        { '@type': 'City', name: 'Sharjah' },
+        { '@type': 'City', name: 'Ajman' },
+        { '@type': 'City', name: 'Umm Al Quwain' },
+        { '@type': 'Country', name: 'United Arab Emirates' },
+        { '@type': 'Place', name: 'GCC' },
+      ]
   return {
     '@type': 'ProfessionalService',
     '@id': LB_ID,
@@ -76,10 +89,7 @@ function localBusiness() {
     telephone: company.phone,
     email: company.email,
     address,
-    areaServed: [
-      { '@type': 'Country', name: 'United Arab Emirates' },
-      { '@type': 'Place', name: 'GCC' },
-    ],
+    areaServed,
     parentOrganization: { '@id': ORG_ID },
     sameAs: sameAsUrls(),
     knowsAbout: [
@@ -89,7 +99,9 @@ function localBusiness() {
       'AI agents',
       'WhatsApp chatbot development',
       'ERP software',
-      'UAE e-invoicing',
+      'UAE e-invoicing 2027',
+      'Einvix e-invoice-only software',
+      'Zoho Books UAE partner',
       'Website development',
       'E-commerce development',
       'Branding',
@@ -145,7 +157,12 @@ function service(route: Route) {
     description: route.description,
     url: absUrl(route.path),
     provider: { '@id': ORG_ID },
-    areaServed: { '@type': 'Country', name: 'United Arab Emirates' },
+    areaServed: route.areaServed
+      ? [
+          { '@type': 'City', name: route.areaServed },
+          { '@type': 'Country', name: 'United Arab Emirates' },
+        ]
+      : { '@type': 'Country', name: 'United Arab Emirates' },
     ...(cat && cat.subservices.length
       ? {
           hasOfferCatalog: {
@@ -231,7 +248,7 @@ function faqPage(route: Route) {
 export function buildJsonLd(route: Route): string {
   const graph: unknown[] = [organization(), website()]
   if (route.page !== 'notFound' && !route.noindex) graph.push(webPage(route))
-  if (route.schema.includes('ProfessionalService')) graph.push(localBusiness())
+  if (route.schema.includes('ProfessionalService')) graph.push(localBusiness(route))
   if (route.schema.includes('Service')) graph.push(service(route))
   if (route.schema.includes('SoftwareApplication')) graph.push(softwareApp())
   if (route.schema.includes('Editions')) graph.push(softwareApp(), ...editionApps())

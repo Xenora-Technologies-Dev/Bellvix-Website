@@ -299,7 +299,7 @@ export const categories: Category[] = [
         summary:
           'Make your ERP or billing system compliant and connect it to your Accredited Service Provider (ASP).',
         bullets: ['Readiness review and data clean-up', 'End-to-end testing before your deadline'],
-        href: '/services/business-systems/uae-e-invoicing-integration',
+        href: '/e-invoicing-uae',
       },
       {
         id: 'zoho-odoo-sap-integration',
@@ -328,7 +328,8 @@ export const categories: Category[] = [
     ],
     tech: ['Zoho', 'Odoo', 'SAP', 'Jira', 'Confluence', 'PostgreSQL', 'Excel / CSV'],
     related: [
-      { label: 'UAE e-invoicing integration', href: '/services/business-systems/uae-e-invoicing-integration' },
+      { label: 'UAE e-invoicing 2027 & Einvix', href: '/e-invoicing-uae' },
+      { label: 'Zoho Books UAE partner', href: '/zoho-books-uae' },
       { label: 'UAE e-invoicing 2027 guide', href: '/insights/uae-e-invoicing-guide' },
       { label: 'Bellvix OS', href: '/bellvix-os' },
     ],

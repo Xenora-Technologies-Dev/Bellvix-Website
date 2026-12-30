@@ -3,30 +3,30 @@ import type { Faq } from './types'
 export const homeFaqs: Faq[] = [
   {
     q: 'What does Bellvix Technologies do?',
-    a: 'Bellvix Technologies is a UAE-based technology company. We provide IT consulting, custom software and mobile apps, AI and WhatsApp automation, UAE e-invoicing integration, websites and e-commerce, and branding and digital marketing, and we build Bellvix OS, a company operating system.',
+    a: 'Bellvix Technologies is a UAE-based technology partner. We provide IT consulting, custom software and mobile apps, AI and WhatsApp automation, UAE e-invoicing readiness (including Einvix for legacy/offline software), Zoho Books UAE setup and support, websites and digital marketing, and we build Bellvix OS, our company operating system.',
   },
   {
-    q: 'Where is Bellvix Technologies located?',
-    a: 'Bellvix Technologies FZE is registered at Al Shmookh Business Center, One UAQ, UAQ Free Trade Zone, United Arab Emirates. We work with businesses across the UAE, and our offshore development team is based in India.',
+    q: 'Where is Bellvix Technologies located and which emirates do you serve?',
+    a: 'Bellvix Technologies FZE is registered at Al Shmookh Business Center, One UAQ, UAQ Free Trade Zone, United Arab Emirates. We serve businesses across Dubai, Sharjah, Ajman, Umm Al Quwain and the wider UAE, backed by our engineering team in India.',
   },
   {
     q: 'What is Bellvix OS?',
-    a: 'Bellvix OS is our company operating system: one connected platform for ERP, CRM, HRMS, project management and AI features, with UAE e-invoicing readiness, VAT return compliance and Corporate Tax calculation. You can start with one module and add more as you grow.',
+    a: 'Bellvix OS is our company operating system: one connected platform for ERP, CRM, HRMS, project management, van sales, food wholesale and automotive workshops, with UAE VAT and Corporate Tax compliance built in.',
   },
   {
-    q: 'Can Bellvix help us comply with UAE e-invoicing?',
-    a: 'Yes. We make your ERP or billing system e-invoicing ready, clean up the data and connect it to the Accredited Service Provider (ASP) you appoint, then test it end to end. Bellvix is not an ASP itself.',
+    q: 'Can Bellvix help us comply with UAE e-invoicing 2027?',
+    a: 'Yes. We work with accredited ASPs and handle readiness gap analysis, EmaraTax ASP registration and appointment, ERP or Zoho Books integration, and ongoing assistance. If you run legacy or offline billing software, Einvix by Bellvix lets you issue UAE e-invoices without replacing your existing system.',
+  },
+  {
+    q: 'Is Bellvix an approved Zoho Books partner in the UAE?',
+    a: 'Yes. Bellvix Technologies FZE is an approved Zoho Books reseller partner in the UAE. We handle Zoho Books subscriptions, setup, data migration, UAE e-invoicing configuration, training and ongoing support at zohosupport@bellvix.com.',
   },
   {
     q: 'Do you build WhatsApp chatbots?',
     a: 'Yes. We build WhatsApp chatbots and assistants for bookings, confirmations, reminders, FAQs, lead capture and live ERP or CRM data, with interactive buttons and handover to staff. CliniqFlow and RemindiQ are two examples.',
   },
   {
-    q: 'Do you work with small businesses?',
-    a: 'Yes. We work with single-founder companies, SMEs and larger organisations. Bellvix OS Lite, for example, is designed for small and single-person companies.',
-  },
-  {
     q: 'How do we start a project with Bellvix?',
-    a: 'Send us a message through the contact form, email info@bellvix.com or WhatsApp +971 50 180 7814. We start with a short discovery call to understand your goals, then share a recommended scope and next steps.',
+    a: 'Send us a message through the contact form, email info@bellvix.com (or zohosupport@bellvix.com for Zoho Books support) or WhatsApp +971 50 180 7814. We start with a short discovery call and share a clear recommended scope.',
   },
 ]

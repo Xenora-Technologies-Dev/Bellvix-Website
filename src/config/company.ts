@@ -10,6 +10,7 @@ export const company = {
   phone: '+971501807814',
   phoneDisplay: '+971 50 180 7814',
   email: 'info@bellvix.com',
+  zohoSupportEmail: 'zohosupport@bellvix.com',
   whatsapp: '971501807814',
   address: {
     line1: 'Al Shmookh Business Center',
@@ -36,7 +37,7 @@ export const entityFacts = [
   `Legal name: ${company.legalName}`,
   'Type: Free Zone Establishment (FZE), UAE',
   `Address: ${company.address.line1}, ${company.address.line2}, ${company.address.line3}, ${company.address.country}`,
-  'Offer: IT consulting, software and mobile apps, AI and automation, WhatsApp chatbots, Bellvix OS (company operating system: ERP, CRM, HRMS, project management), UAE e-invoicing integration, websites and e-commerce, branding and digital marketing',
+  'Offer: IT consulting, software and mobile apps, AI and automation, WhatsApp chatbots, Bellvix OS (company operating system: ERP, CRM, HRMS, project management), UAE e-invoicing readiness and Einvix (in-house e-invoice-only software), Zoho Books UAE reseller partner & support, websites and e-commerce, branding and digital marketing',
   `Phone and WhatsApp: ${company.phoneDisplay}`,
   `Email: ${company.email}`,
 ]
@@ -50,6 +51,8 @@ export const sameAsUrls = (): string[] => socialLinks.map((l) => l.url)
 export const telHref = () => `tel:${company.phone}`
 export const mailtoHref = (subject?: string) =>
   `mailto:${company.email}${subject ? `?subject=${encodeURIComponent(subject)}` : ''}`
+export const zohoMailtoHref = (subject?: string) =>
+  `mailto:${company.zohoSupportEmail}${subject ? `?subject=${encodeURIComponent(subject)}` : ''}`
 export function whatsappHref(prefill?: string): string {
   const base = `https://wa.me/${company.whatsapp}`
   return prefill ? `${base}?text=${encodeURIComponent(prefill)}` : base
