@@ -6,6 +6,13 @@ import type { Route } from '../site/routes'
 
 const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('Al Shmookh Business Center, One UAQ, UAQ Free Trade Zone, Umm Al Quwain, UAE')}`
 
+const businessHours = [
+  { days: 'Monday – Thursday', time: '7 AM – 9 PM' },
+  { days: 'Friday', time: '7 AM – 12 PM' },
+  { days: 'Saturday', time: '7 AM – 3 PM' },
+  { days: 'Sunday', time: 'Closed' },
+]
+
 export default function Contact({ route }: { route: Route }) {
   const channels = [
     { icon: MessageCircle, label: 'WhatsApp', value: company.phoneDisplay, href: whatsappHref('Hello Bellvix,'), external: true },
@@ -51,9 +58,17 @@ export default function Contact({ route }: { route: Route }) {
             </div>
             <div className="flex gap-4 rounded-xl border border-white/8 bg-panel p-5">
               <Clock size={20} className="mt-1 shrink-0 text-cyan" aria-hidden="true" />
-              <div>
+              <div className="min-w-0 flex-1">
                 <span className="block text-xs tracking-[0.16em] text-faint uppercase">Hours</span>
-                <p className="mt-1 text-sm text-ink/90">[Business hours to be confirmed] · Gulf Standard Time (UTC+4)</p>
+                <dl className="mt-1 space-y-1 text-sm text-ink/90">
+                  {businessHours.map((h) => (
+                    <div key={h.days} className="flex flex-wrap justify-between gap-x-4">
+                      <dt>{h.days}</dt>
+                      <dd className="font-semibold whitespace-nowrap">{h.time}</dd>
+                    </div>
+                  ))}
+                </dl>
+                <p className="mt-2 text-xs text-mute">Gulf Standard Time (UTC+4)</p>
               </div>
             </div>
           </div>
