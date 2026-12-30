@@ -75,7 +75,7 @@ export const articles: InsightArticle[] = [
           { lead: 'Confirm your revenue phase.', text: 'Check your most recent accounting period revenue to confirm whether your mandatory go-live date is 1 January 2027, 1 July 2027 or 1 October 2027 (government entities).' },
           { lead: 'Run a readiness gap analysis.', text: 'Audit your customer and supplier TRNs, legal names, addresses, tax categories and credit note workflows before selecting an integration path.' },
           { lead: 'Appoint an Accredited Service Provider on EmaraTax.', text: 'Complete e-invoicing registration and link your chosen ASP per TRN ahead of your appointment deadline.' },
-          { lead: 'Choose your software path.', text: 'Connect your existing ERP or Zoho Books, upgrade to Bellvix OS, or use Einvix by Bellvix if you rely on legacy or offline billing software and only need e-invoicing.' },
+          { lead: 'Choose your software path.', text: 'Connect your existing ERP, accounting or billing software, or use Einvix by Bellvix if you rely on legacy or offline billing software and only need e-invoicing.' },
           { lead: 'Test invoices and credit notes end to end.', text: 'Validate live scenarios—standard tax invoices, credit notes and customer master updates—well before mandatory go-live.' },
         ],
         ctaLink: { label: 'Explore our UAE e-invoicing 2027 services →', href: '/e-invoicing-uae' },
@@ -200,14 +200,6 @@ export const articles: InsightArticle[] = [
         ],
       },
       {
-        heading: 'Three practical options for legacy systems',
-        bullets: [
-          { lead: 'Option 1: Keep your legacy software and add Einvix.', text: 'Use Einvix by Bellvix—our in-house e-invoice-only software—so your team can issue UAE e-invoices without replacing the offline or legacy software they already rely on.' },
-          { lead: 'Option 2: Move accounting to Zoho Books.', text: 'If you mainly need modern cloud accounting and UAE VAT alongside e-invoicing, migrating to Zoho Books through Bellvix gives you a clean, supported platform.' },
-          { lead: 'Option 3: Upgrade to Bellvix OS.', text: 'If you have outgrown your legacy tool and also need multi-warehouse stock, van sales or workshop workflows, Bellvix OS replaces fragmented tools with one e-invoicing-ready ERP.' },
-        ],
-      },
-      {
         heading: 'How Einvix by Bellvix works for your team',
         paragraphs: [
           'Einvix is developed in-house by Bellvix specifically as e-invoice-only software. It is designed for businesses that want to keep their existing offline or legacy accounting workflow intact while meeting UAE e-invoicing requirements through their appointed Accredited Service Provider.',
@@ -227,7 +219,7 @@ export const articles: InsightArticle[] = [
       },
       {
         q: 'Can we start with Einvix now and upgrade to a full ERP later?',
-        a: 'Yes. Einvix lets you meet your UAE e-invoicing deadline without rushing an ERP replacement, while leaving you free to upgrade to Bellvix OS or Zoho Books on your own schedule.',
+        a: 'Yes. Einvix lets you meet your UAE e-invoicing deadline without rushing an ERP replacement, while leaving you free to change systems later on your own schedule.',
       },
     ],
     ctaTitle: 'Using legacy or offline billing software? Ask about Einvix.',
@@ -358,7 +350,7 @@ export const articles: InsightArticle[] = [
         heading: 'Six things to check before signing an IT partner in the UAE',
         ordered: [
           { lead: 'UAE compliance fluency.', text: 'Ask how they handle UAE VAT 201, Corporate Tax readiness and the phased 2027 UAE e-invoicing deadlines—including EmaraTax ASP appointment.' },
-          { lead: 'Honest tool selection.', text: 'A strong partner will tell you when cloud accounting like Zoho Books is enough, when e-invoice-only software like Einvix saves you from an unnecessary migration, and when a full ERP like Bellvix OS makes sense.' },
+          { lead: 'Understanding of your workflow.', text: 'A strong partner takes time to learn how your team works and what systems you already use before proposing a solution.' },
           { lead: 'Real production delivery.', text: 'Look for concrete operational workflows they have actually shipped—such as van sales stock control, workshop job cards, food wholesale trading or WhatsApp booking bots.' },
           { lead: 'Clear ownership and scope.', text: 'Ensure milestones, deliverables, data ownership and post-go-live support channels are written clearly before work starts.' },
           { lead: 'Accessible UAE communication.', text: 'You should have a responsive UAE point of contact backed by capable engineers, not a ticket queue that disappears after launch.' },

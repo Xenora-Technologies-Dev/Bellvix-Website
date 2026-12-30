@@ -117,6 +117,6 @@ export const einvoicingFaqs: Faq[] = [
   },
   {
     q: 'Do we have to replace our current ERP or Zoho Books?',
-    a: 'Not necessarily. We integrate existing ERPs and Zoho Books directly with your appointed ASP, offer Einvix for legacy or offline billing tools, or deploy Bellvix OS if you are ready for a full e-invoicing-ready ERP.',
+    a: 'No. We integrate existing ERPs and Zoho Books directly with your appointed ASP, and offer Einvix for legacy or offline billing tools.',
   },
 ]

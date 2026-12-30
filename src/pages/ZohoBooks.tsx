@@ -1,11 +1,11 @@
 import { company, whatsappHref, zohoMailtoHref } from '../config/company'
-import { zohoBooksFaqs, zohoServices, zohoSteps, zohoWhenToChoose, ZOHO_SUPPORT_EMAIL } from '../content/zohoBooks'
+import { zohoBooksFaqs, zohoServices, zohoSteps, ZOHO_SUPPORT_EMAIL } from '../content/zohoBooks'
 import { CtaBand } from '../components/sections/CtaBand'
 import { Steps } from '../components/sections/common'
 import { Button } from '../components/ui/Button'
 import { FaqList } from '../components/ui/FaqList'
 import { PageHero } from '../components/ui/PageHero'
-import { Bullets, Section } from '../components/ui/Section'
+import { Section } from '../components/ui/Section'
 import type { Route } from '../site/routes'
 
 export default function ZohoBooks({ route }: { route: Route }) {
@@ -56,32 +56,6 @@ export default function ZohoBooks({ route }: { route: Route }) {
       </Section>
 
       <Section
-        eyebrow="Choosing the right fit"
-        title="Should you choose Zoho Books or Bellvix OS?"
-        intro="We offer both Zoho Books and our own Bellvix OS so we can recommend the right system for how your business actually operates."
-      >
-        <div className="grid gap-5 lg:grid-cols-2">
-          {zohoWhenToChoose.map((col, idx) => (
-            <div key={col.title} className={'rounded-xl p-7 ' + (idx === 0 ? 'gradient-border' : 'border border-white/8 bg-panel')}>
-              <h3 className="text-xl font-bold">{col.title}</h3>
-              <Bullets items={[...col.points]} className="mt-5" />
-              <div className="mt-6">
-                {idx === 0 ? (
-                  <Button href="#enquire" arrow>
-                    Start with Zoho Books
-                  </Button>
-                ) : (
-                  <Button href="/bellvix-os" variant="secondary" arrow>
-                    Explore Bellvix OS
-                  </Button>
-                )}
-              </div>
-            </div>
-          ))}
-        </div>
-      </Section>
-
-      <Section
         eyebrow="Dedicated support"
         title="How do Zoho Books clients reach Bellvix support?"
         intro="Zoho Books support requests have their own dedicated Bellvix address so your accounting team gets prompt partner attention."
@@ -106,7 +80,7 @@ export default function ZohoBooks({ route }: { route: Route }) {
               </a>
             </p>
             <p className="mt-2 text-sm text-mute">
-              For Bellvix OS, custom software, Einvix, websites or WhatsApp automation—or WhatsApp us directly on {company.phoneDisplay}.
+              For other Bellvix services, or WhatsApp us directly on {company.phoneDisplay}.
             </p>
           </div>
         </div>

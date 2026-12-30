@@ -39,6 +39,17 @@ const intents: Intent[] = [
     }),
   },
   {
+    id: 'zoho',
+    match: /(zoho|zoho books|zohosupport)/i,
+    answer: () => ({
+      text: 'Bellvix Technologies is an approved Zoho Books reseller partner in the UAE. We handle subscriptions, UAE setup, data migration, Zoho Books e-invoicing and EmaraTax ASP appointment, user training and ongoing support. For Zoho support, email zohosupport@bellvix.com.',
+      links: [
+        { label: 'Zoho Books UAE partner', href: '/zoho-books-uae' },
+        { label: 'Zoho Books e-invoicing guide', href: '/insights/zoho-books-e-invoicing-setup-uae' },
+      ],
+    }),
+  },
+  {
     id: 'pricing',
     match: /\b(price|pricing|prices|cost|costs|how much|quote|quotation|rate|rates|fee|fees|budget|subscription|package|plans?)\b/i,
     answer: () => ({
@@ -93,17 +104,6 @@ const intents: Intent[] = [
         { label: 'Book a demo', href: '/bellvix-os#book-demo' },
       ],
       lead: 'Bellvix OS demo',
-    }),
-  },
-  {
-    id: 'zoho',
-    match: /(zoho|zoho books|zohosupport)/i,
-    answer: () => ({
-      text: 'Bellvix Technologies is an approved Zoho Books reseller partner in the UAE. We handle subscriptions, UAE setup, data migration, Zoho Books e-invoicing and EmaraTax ASP appointment, user training and ongoing support. For Zoho support, email zohosupport@bellvix.com.',
-      links: [
-        { label: 'Zoho Books UAE partner', href: '/zoho-books-uae' },
-        { label: 'Zoho Books e-invoicing guide', href: '/insights/zoho-books-e-invoicing-setup-uae' },
-      ],
     }),
   },
   {

@@ -36,25 +36,6 @@ export const zohoSteps = [
   { n: '04', name: 'Training & ongoing partner support', text: 'Your team goes live with hands-on training and direct access to Bellvix support at zohosupport@bellvix.com.' },
 ] as const
 
-export const zohoWhenToChoose = [
-  {
-    title: 'Choose Zoho Books when…',
-    points: [
-      'Your primary need is clean cloud accounting, UAE VAT returns and e-invoicing.',
-      'You want a fast go-live with standard invoicing, purchases and bank reconciliation.',
-      'You have an accountant or small finance team looking for a familiar, well-supported UAE cloud accounting tool.',
-    ],
-  },
-  {
-    title: 'Choose Bellvix OS when…',
-    points: [
-      'You need operational workflows beyond accounting—such as van sales mobile invoicing, workshop job cards or multi-warehouse wholesale distribution.',
-      'You want ERP, CRM, HRMS, project management and custom workflows unified in one platform.',
-      'You need custom integrations or WhatsApp automation tailored to your operations.',
-    ],
-  },
-] as const
-
 export const zohoBooksFaqs: Faq[] = [
   {
     q: 'Is Bellvix an approved Zoho Books partner in the UAE?',
@@ -71,9 +52,5 @@ export const zohoBooksFaqs: Faq[] = [
   {
     q: 'Can you migrate our data from spreadsheets or old accounting software?',
     a: 'Yes. We clean and import your customer list, supplier list, item catalogue, chart of accounts and opening balances so your books start clean in Zoho Books.',
-  },
-  {
-    q: 'Should we choose Zoho Books or Bellvix OS?',
-    a: 'If you primarily need cloud accounting, UAE VAT and e-invoicing, Zoho Books is a fast, practical fit. If you also need operational modules such as van sales, workshop job cards or custom workflows, Bellvix OS is built for that. We help you choose honestly.',
   },
 ]

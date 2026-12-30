@@ -152,7 +152,7 @@ export const locations: LocationPage[] = [
     highlights: [
       { name: 'Local UAQ technology partner', text: 'Registered at Al Shmookh Business Center, One UAQ, UAQ Free Trade Zone, serving UAQ and the wider UAE.' },
       { name: 'UAE e-invoicing 2027 & Einvix', text: 'Gap analysis, EmaraTax ASP appointment, software integration and Einvix—our in-house e-invoice-only software for legacy or offline billing tools.' },
-      { name: 'Bellvix OS & Zoho Books', text: 'Full company operating system for operational businesses, plus approved Zoho Books reseller setup and support for cloud accounting.' },
+      { name: 'Bellvix OS & Zoho Books', text: 'Bellvix OS implementation, and Zoho Books setup and support as an approved reseller partner.' },
       { name: 'Websites, apps & AI automation', text: 'Business websites, e-commerce, mobile apps, WhatsApp chatbots and dedicated offshore engineering teams.' },
     ],
     faqs: [

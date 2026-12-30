@@ -105,7 +105,7 @@ export default function EInvoicing({ route }: { route: Route }) {
       <Section
         eyebrow="Software options"
         title="Which accounting and ERP systems does Bellvix connect?"
-        intro="We integrate your existing ERP or Zoho Books account, deploy Einvix for legacy or offline software, or implement Bellvix OS if you want a full e-invoicing-ready ERP."
+        intro="We connect ERP, accounting and billing systems to your appointed ASP, and deploy Einvix for legacy or offline software."
       >
         <div className="grid gap-10 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-5">
